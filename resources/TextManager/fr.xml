@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations>
+  <text key="Welcome">Bienvenue dans Ender !</text>
+  <text key="User.Greeting">Bonjour {name} !</text>
+</translations>
