@@ -37,6 +37,7 @@ final class TranslationFileLoader
         $extension = strtolower(pathinfo($file, PATHINFO_EXTENSION));
         $data = match ($extension) {
             'json' => $this->parseJson($content, $file),
+            'yaml', 'yml' => YamlCatalogLoader::parse($content, $file),
             'xml' => $this->parseXml($content, $file),
             'xlf', 'xliff' => $this->parseXliff($content, $file),
             default => throw new TextManagerException(sprintf('Unsupported translation format: %s', $extension)),

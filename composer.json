@@ -1,6 +1,6 @@
 {
   "name": "ender/text-manager",
-  "description": "Standalone multilingual text catalogs with JSON, XML and XLIFF support",
+  "description": "Standalone multilingual text catalogs with JSON, YAML, XML and XLIFF support",
   "type": "library",
   "license": "BSD-3-Clause",
   "authors": [
@@ -14,7 +14,9 @@
     "galactic-shrine/translation-contracts": "^0.1"
   },
   "suggest": {
-    "ext-dom": "XML and XLIFF translation catalogs"
+    "ext-dom": "XML and XLIFF translation catalogs",
+    "ext-intl": "ICU formatting and pluralization in YAML translations",
+    "ext-yaml": "YAML and YML translation catalogs"
   },
   "autoload": {
     "psr-4": {

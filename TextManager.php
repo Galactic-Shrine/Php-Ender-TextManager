@@ -19,6 +19,8 @@ class TextManager implements \GalacticShrine\Translation\Contracts\TranslatorInt
 
     /** @var array<string, array<string, array<string, string>>> domain -> locale -> key -> text */
     private array $texts = [];
+    /** @var array<string, array<string, array<string, true>>> YAML entries with typed ICU arguments */
+    private array $icu = [];
     private readonly TranslationFileLoader $loader;
 
     public function __construct(private string $defaultLanguage = self::DEFAULT_LANGUAGE)
@@ -51,6 +53,7 @@ class TextManager implements \GalacticShrine\Translation\Contracts\TranslatorInt
         self::assertKey($key);
         $domain = self::validateDomain($domain);
         $this->texts[$domain][$language][$key] = $text;
+        unset($this->icu[$domain][$language][$key]);
     }
 
     public function getText(string $key, ?string $language = null, ?string $domain = null, array $parameters = []): string
@@ -60,9 +63,10 @@ class TextManager implements \GalacticShrine\Translation\Contracts\TranslatorInt
         self::assertLanguage($language);
         $domain = self::validateDomain($domain);
 
-        $text = $this->texts[$domain][$language][$key]
-            ?? $this->texts[$domain][$this->defaultLanguage][$key]
-            ?? 'Text not found';
+        if (!isset($this->texts[$domain][$language][$key])) {
+            $language = $this->defaultLanguage;
+        }
+        $text = $this->texts[$domain][$language][$key] ?? 'Text not found';
 
         if ($parameters === []) {
             return $text;
@@ -73,6 +77,20 @@ class TextManager implements \GalacticShrine\Translation\Contracts\TranslatorInt
                 throw new TextManagerException('Translation parameters must have identifier keys and scalar values.');
             }
             $replacements['{' . $name . '}'] = (string) $value;
+        }
+        if (isset($this->icu[$domain][$language][$key])) {
+            if (!class_exists(\MessageFormatter::class)) {
+                throw new TextManagerException('Formatting ICU translation arguments requires ext-intl.');
+            }
+            try {
+                $formatted = \MessageFormatter::formatMessage($language, $text, $parameters);
+            } catch (\IntlException | \ValueError $error) {
+                throw new TextManagerException(sprintf('Invalid ICU translation %s (%s, %s).', $key, $language, $domain), 0, $error);
+            }
+            if ($formatted === false) {
+                throw new TextManagerException(sprintf('Invalid ICU translation %s (%s, %s).', $key, $language, $domain));
+            }
+            return $formatted;
         }
         return strtr($text, $replacements);
     }
@@ -109,22 +127,38 @@ class TextManager implements \GalacticShrine\Translation\Contracts\TranslatorInt
         }
         // Apply atomically after all translations have been checked.
         $this->texts[$domain][$language] = array_replace($this->texts[$domain][$language] ?? [], $data);
+        $isYaml = in_array(strtolower(pathinfo($file, PATHINFO_EXTENSION)), ['yaml', 'yml'], true);
+        foreach ($data as $key => $text) {
+            unset($this->icu[$domain][$language][$key]);
+            if ($isYaml && preg_match('/\{\s*[A-Za-z][A-Za-z0-9_]*\s*,/', $text)) {
+                $this->icu[$domain][$language][$key] = true;
+            }
+        }
     }
 
     /**
      * Load catalog files from $projectDirectory/TextManager.
-     * Empty $domain loads all domains; $fileType='all' loads all 4 formats.
+     * Empty $domain loads all domains; $fileType='all' loads all supported extensions.
      */
     public function loadFiles(string $projectDirectory, string $domain = '', string $fileType = 'json'): void
     {
         $directory = rtrim($projectDirectory, '/\\') . DIRECTORY_SEPARATOR . self::DEFAULT_DIRECTORY_NAME;
+        $this->loadDirectory($directory, $domain, $fileType);
+    }
+
+    /** Discover catalog filenames in ascending order. Later entries replace earlier entries. */
+    public function loadDirectory(string $directory, string $domain = '', string $fileType = 'all', bool $required = true): void
+    {
+        if (!$required && !file_exists($directory)) {
+            return;
+        }
         if (!is_dir($directory) || !is_readable($directory)) {
             throw new TextManagerException(sprintf('TextManager directory not found or unreadable: %s', $directory));
         }
         if ($domain !== '') {
             self::validateDomain($domain);
         }
-        $allowed = ['json', 'xml', 'xlf', 'xliff'];
+        $allowed = ['json', 'xml', 'xlf', 'xliff', 'yaml', 'yml'];
         $fileType = strtolower($fileType);
         if ($fileType !== 'all' && !in_array($fileType, $allowed, true)) {
             throw new TextManagerException(sprintf('Unsupported catalog format: %s', $fileType));
@@ -140,7 +174,10 @@ class TextManager implements \GalacticShrine\Translation\Contracts\TranslatorInt
             if ($info === null || ($domain !== '' && $info['domain'] !== $domain)) {
                 continue;
             }
-            if ($fileType !== 'all' && $info['extension'] !== $fileType) {
+            $matchingType = in_array($fileType, ['yaml', 'yml'], true)
+                ? in_array($info['extension'], ['yaml', 'yml'], true)
+                : $info['extension'] === $fileType;
+            if ($fileType !== 'all' && !$matchingType) {
                 continue;
             }
             $path = $directory . DIRECTORY_SEPARATOR . $filename;
@@ -150,7 +187,7 @@ class TextManager implements \GalacticShrine\Translation\Contracts\TranslatorInt
             $this->loadFile($path);
             ++$matched;
         }
-        if ($matched === 0) {
+        if ($required && $matched === 0) {
             throw new TextManagerException(sprintf('No matching catalogs found in %s', $directory));
         }
     }
@@ -202,7 +239,7 @@ class TextManager implements \GalacticShrine\Translation\Contracts\TranslatorInt
     /** @return array{domain: string, language: string, extension: string}|null */
     private static function parseFilename(string $filename): ?array
     {
-        if (!preg_match('/\A(?:(?<domain>[A-Za-z][A-Za-z0-9_.-]*)\.)?(?<language>[a-z]{2})\.(?<ext>json|xml|xlf|xliff)\z/D', $filename, $m)) {
+        if (!preg_match('/\A(?:(?<domain>[A-Za-z][A-Za-z0-9_.-]*)\.)?(?<language>[a-z]{2})\.(?<ext>json|xml|xlf|xliff|ya?ml)\z/D', $filename, $m)) {
             return null;
         }
         return ['domain' => $m['domain'] !== '' ? $m['domain'] : self::DEFAULT_DOMAIN, 'language' => $m['language'], 'extension' => $m['ext']];

@@ -12,16 +12,16 @@ echo $texts->getText('User.Greeting', 'en', null, ['name' => 'James']);
 Files live in `PROJECT/TextManager/` with either `en.json` or
 `checkout.en.json` naming. The `checkout` prefix is a *domain*. Different
 domains do not collide. `loadFiles($projectDirectory, $domain = '',
-$fileType = 'json')` accepts one extension or `all` for JSON/XML/XLF/XLIFF.
+$fileType = 'json')` accepts one extension or `all` for JSON, XML, XLIFF and YAML.
+`loadDirectory($directory)` discovers all supported formats in an explicit directory.
 `loadFile($filePath, $languageOverride = null, $domainOverride = null)` loads a
-single file. Domain-specific missing translations fall back to **English within
-that domain**, then to the existing `Text not found` sentinel.
+single file. A missing translation falls back to the configured default language
+in the same domain. `getText()` returns `Text not found` when both fail.
+`Translate()` returns the requested key in that case.
 
-Language codes must be exactly two ASCII lowercase letters. Keys must begin
-with uppercase A-Z and contain only letters and internal dots, for example
-`User.Greeting`. The old extended `zh_hans`/`zh_hant` codes are not accepted by
-this compatibility-first, two-letter implementation. Regional language tags
-are a proposed future versioned feature.
+Language codes use two ASCII lowercase letters. Each key segment starts with
+an ASCII letter and can then contain ASCII letters, digits and underscores.
+Dots separate segments, for example `User.Greeting`.
 
 JSON files contain a flat map, for example `{"User.Greeting":"Hi!"}`.
 XML files use `<translations><text key="User.Greeting">Hi!</text></translations>`.
@@ -30,3 +30,31 @@ XML parsing forbids DTD declarations and external network access.
 
 Legacy `Ender\TextManager\TextManager` and its exception remain available as
 deprecated aliases for migrating old source code.
+# YAML translation catalogs
+
+Use the optional PECL `ext-yaml` extension with PHP 8.4 or 8.5. JSON, XML and
+XLIFF catalogs keep their existing behavior and do not require `ext-yaml`.
+`loadFile()` accepts `.yaml` and `.yml`. Either extension in `loadFiles()`
+selects both YAML spellings. The existing `all` selector includes them.
+
+YAML accepts one UTF-8 mapping with string leaves. Nested mappings produce
+dotted keys, so `home: {title: "Welcome"}` is read as `home.title`. Existing
+dotted keys also work. Quote values that YAML could interpret as numbers or
+booleans. Translation strings, including ICU patterns, are kept as data.
+
+Install `ext-yaml` for your PHP runtime from the PECL distribution (or via your
+OS package manager), then check `php --ri yaml`. Use `ext-intl` for typed ICU
+arguments such as `{count, plural, one {# item} other {# items}}`. Read the raw
+pattern by omitting parameters. Simple `{name}` interpolation is available
+without `ext-intl`.
+
+Set `yaml.decode_php=0`, `yaml.decode_timestamp=0` and `yaml.decode_binary=0`.
+Catalogs accept a single UTF-8 mapping with string leaves, up to 1 MiB,
+10,000 entries and 32 mapping levels. Custom tags, tag directives, sequences,
+non-string leaves and alias references are rejected. The ext-yaml callback
+API has no alias events and would ordinarily overwrite repeated PHP map keys.
+The loader prevents alias resolution and preserves distinct keys until it
+can validate their decoded forms. LibYAML resolves plain scalar types
+using YAML 1.1 rules.
+
+[Galactic-Shrine YAML authoring conventions](../Php-Ender-Documentation/I18N.md)
