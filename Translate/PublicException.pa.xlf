@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="pa" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.translation.parameters_invalid" xml:space="preserve"><source>A translation parameter is invalid.</source><target>ਇੱਕ ਪ੍ਰਸਿੱਧ ਪ੍ਰਸਿੱਧ ਪ੍ਰਸਿੱਧ ਪ੍ਰਸਿੱਧ ਪ੍ਰਸਿੱਧ ਹੈ.</target></trans-unit>
+      <trans-unit id="ender.translation.icu_extension_missing" xml:space="preserve"><source>Formatting ICU translations requires the PHP Intl extension.</source><target>ICU ਟਿੱਪਣੀ ਨੂੰ ਬਣਾਉਣ ਲਈ PHP Intl ਵਿਕਾਸ ਦੀ ਲੋੜ ਹੈ.</target></trans-unit>
+      <trans-unit id="ender.translation.icu_invalid" xml:space="preserve"><source>The ICU translation is invalid.</source><target>ICU ਟਿੱਪਣੀ ਨਹੀ ਹੈ.</target></trans-unit>
+      <trans-unit id="ender.translation.filename_invalid" xml:space="preserve"><source>The translation catalogue name is invalid.</source><target>ਡਾਊਨਲੋਡ ਕਲਾਸ ਦਾ ਨਾਮ ਨਹੀ ਹੈ.</target></trans-unit>
+      <trans-unit id="ender.translation.value_invalid" xml:space="preserve"><source>A translation value must be text.</source><target>ਟਿੱਪਣੀ ਨੂੰ ਟਿੱਪਣੀ ਨੂੰ ਟਿੱਪਣੀ ਨੂੰ ਟਿੱਪਣੀ ਹੈ.</target></trans-unit>
+      <trans-unit id="ender.translation.directory_unreadable" xml:space="preserve"><source>The translation directory is missing or unreadable.</source><target>ਟੈਟੂ ਕਾਪੀਰਾਈਟ ਨਹੀ ਹੈ ਜ ਨਹੀ ਹੈ.</target></trans-unit>
+      <trans-unit id="ender.translation.catalogue_format_unsupported" xml:space="preserve"><source>This catalogue format is unsupported.</source><target>This catalogue format is not supported. ਇਹ ਕਲਾਸ ਫਾਰਮ ਨੂੰ ਸਹਿਯੋਗ ਕੀਤਾ ਗਿਆ ਹੈ.</target></trans-unit>
+      <trans-unit id="ender.translation.directory_scan_failed" xml:space="preserve"><source>The translation directory could not be scanned.</source><target>ਟੈਟੂ ਕਾਪੀਰਾਈਟ ਨੂੰ ਸਕੇਨ ਕੀਤਾ ਜਾ ਸਕਦਾ ਹੈ.</target></trans-unit>
+      <trans-unit id="ender.translation.catalogue_missing" xml:space="preserve"><source>No matching translation catalogue was found.</source><target>ਕੋਈ ਸੰਪਰਕ ਕਰਨ ਲਈ ਕਲਾਸ ਨੂੰ ਕਲਾਸ ਨੂੰ ਲੱਭਿਆ ਗਿਆ ਹੈ.</target></trans-unit>
+      <trans-unit id="ender.translation.locale_invalid" xml:space="preserve"><source>The language code is invalid.</source><target>ਕਾਪੀਰਾਈਟ ਕਾਪੀਰਾਈਟ ਨਹੀ ਹੈ</target></trans-unit>
+      <trans-unit id="ender.translation.key_invalid" xml:space="preserve"><source>A translation key is invalid.</source><target>ਇੱਕ ਟੈਟੂ ਕੂਕੀ ਨਹੀ ਹੈ.</target></trans-unit>
+      <trans-unit id="ender.translation.domain_invalid" xml:space="preserve"><source>The translation domain is invalid.</source><target>ਟਿੱਪਣੀ ਨੂੰ ਟਿੱਪਣੀ ਨੂੰ ਨਹੀ ਹੈ.</target></trans-unit>
+      <trans-unit id="ender.translation.yaml_extension_missing" xml:space="preserve"><source>YAML translation catalogues require the PHP YAML extension.</source><target>YAML ਟੈਟੂ ਕਲਾਸ ਨੂੰ PHP YAML extension ਦੀ ਲੋੜ ਹੈ.</target></trans-unit>
+      <trans-unit id="ender.translation.yaml_setting_unsafe" xml:space="preserve"><source>A PHP YAML decoder setting is unsafe.</source><target>ਇੱਕ PHP YAML decoder setting ਨੂੰ ਸੁਰੱਖਿਆ ਹੈ.</target></trans-unit>
+      <trans-unit id="ender.translation.yaml_document_invalid" xml:space="preserve"><source>The YAML document has an unsupported encoding or size.</source><target>YAML ਸਰਟੀਫਿਕੇਟ &#x27;ਤੇ ਇੱਕ ਸਹਾਇਤਾ ਨਹੀਂ ਹੈ ਕੋਡਿੰਗ ਜ ਆਕਾਰ ਹੈ.</target></trans-unit>
+      <trans-unit id="ender.translation.yaml_custom_tags" xml:space="preserve"><source>Custom YAML tag directives are forbidden.</source><target>Custom YAML ਟੈਗ ਕੰਟਰੋਲ ਨੂੰ ਬੁਨਿਆਦੀ ਹੈ.</target></trans-unit>
+      <trans-unit id="ender.translation.yaml_not_string" xml:space="preserve"><source>A YAML value must be text.</source><target>ਇੱਕ YAML ਕੀਮਤ text ਹੈ.</target></trans-unit>
+      <trans-unit id="ender.translation.yaml_string_limit" xml:space="preserve"><source>The YAML catalogue contains too many strings.</source><target>YAML ਕਲਾਸ ਵਿਚ ਬਹੁਤ ਸਾਰੇ ਲਾਈਨ ਹਨ.</target></trans-unit>
+      <trans-unit id="ender.translation.yaml_mapping_expected" xml:space="preserve"><source>A YAML translation mapping is required.</source><target>ਇੱਕ YAML ਟੈਟੂ ਮਾਪਿੰਗ ਦੀ ਲੋੜ ਹੈ.</target></trans-unit>
+      <trans-unit id="ender.translation.yaml_entry_limit" xml:space="preserve"><source>The YAML catalogue contains too many entries.</source><target>YAML ਕਲਾਸ ਵਿੱਚ ਬਹੁਤ ਸਾਰੇ ਪੋਸਟਾਂ ਹਨ.</target></trans-unit>
+      <trans-unit id="ender.translation.yaml_merge_forbidden" xml:space="preserve"><source>YAML merges are forbidden in translation catalogues.</source><target>YAML ਕੰਟਰੋਲ ਵਿੱਚ ਕੰਟਰੋਲ ਵਿੱਚ ਕੰਟਰੋਲ ਵਿੱਚ ਕੰਟਰੋਲ ਵਿੱਚ ਕੰਟਰੋਲ ਵਿੱਚ ਕੰਟਰੋਲ ਵਿੱਚ ਕੰਟਰੋਲ ਵਿੱਚ ਕੰਟਰੋਲ ਵਿੱਚ ਕੰਟਰੋਲ ਵਿੱਚ ਕੰਟਰੋਲ ਵਿੱਚ ਕੰਟਰੋਲ ਵਿੱਚ ਕੰਟਰੋਲ ਵਿੱਚ ਕੰਟਰੋਲ ਵਿੱਚ ਕੰਟਰੋਲ ਵਿੱਚ ਕੰਟਰੋਲ ਵਿੱਚ ਕੰਟਰੋਲ ਵਿੱਚ ਕੰਟਰੋਲ ਵਿੱਚ ਕੰਟਰੋਲ ਵਿੱਚ ਕੰਟਰੋਲ ਵਿੱਚ ਕੰਟਰੋਲ ਵਿੱਚ ਕੰਟਰੋਲ ਵਿੱਚ ਕੰਟਰੋਲ ਵਿੱਚ ਕੰਟਰੋਲ ਵਿੱਚ ਕੰਟਰੋਲ ਵਿੱਚ ਕੰਟਰੋਲ</target></trans-unit>
+      <trans-unit id="ender.translation.yaml_alias_forbidden" xml:space="preserve"><source>YAML aliases are forbidden in translation catalogues.</source><target>YAML aliases &#x27;ਤੇ ਟੈਟੂ ਕੰਟਰੋਲ ਵਿੱਚ নিষিদ্ধ ਹਨ.</target></trans-unit>
+      <trans-unit id="ender.translation.yaml_parse_failed" xml:space="preserve"><source>The YAML translation catalogue is invalid.</source><target>YAML ਟੈਟੂ ਕਲਾਸ ਨਹੀ ਹੈ.</target></trans-unit>
+      <trans-unit id="ender.translation.yaml_single_mapping" xml:space="preserve"><source>The catalogue must contain a single YAML mapping.</source><target>ਕਲਾਸ ਨੂੰ ਇੱਕ YAML ਨੈੱਟਵਰਕ ਵਿੱਚ ਸ਼ਾਮਲ ਹੋਣਾ ਚਾਹੀਦਾ ਹੈ.</target></trans-unit>
+      <trans-unit id="ender.translation.yaml_depth_limit" xml:space="preserve"><source>The YAML catalogue exceeds {limit} levels.</source><target>YAML ਕਲਾਸ {limit} ਲੰਬਾਈ ਨੂੰ ਵੱਧ ਹੈ.</target></trans-unit>
+      <trans-unit id="ender.translation.yaml_key_missing" xml:space="preserve"><source>A YAML key must be nonempty text.</source><target>ਇੱਕ YAML ਕੂਕੀ ਨੂੰ ਨੈੱਟਵਰਕ ਟਿੱਪਣੀ ਹੈ.</target></trans-unit>
+      <trans-unit id="ender.translation.yaml_key_invalid" xml:space="preserve"><source>A YAML translation key is invalid.</source><target>ਇੱਕ YAML ਟੈਟੂ ਕਲਾ ਨਹੀ ਹੈ.</target></trans-unit>
+      <trans-unit id="ender.translation.yaml_key_duplicate" xml:space="preserve"><source>The YAML catalogue contains a duplicate translation key.</source><target>YAML ਕਲਾਸ ਵਿੱਚ ਇੱਕ ਡਬਲਿਟ ਟੈਟੂ ਕਲਾਸ ਸ਼ਾਮਲ ਹੈ.</target></trans-unit>
+      <trans-unit id="ender.translation.yaml_value_invalid" xml:space="preserve"><source>A YAML translation must be text or a mapping of strings.</source><target>ਇੱਕ YAML ਟਿੱਪਣੀ ਨੂੰ ਟਿੱਪਣੀ ਜ ਲਾਈਨ ਦੇ ਨਕਸ਼ਾ ਕਰਨ ਲਈ ਹੋਣਾ ਚਾਹੀਦਾ ਹੈ.</target></trans-unit>
+      <trans-unit id="ender.translation.yaml_key_collision" xml:space="preserve"><source>YAML translation keys collide after flattening.</source><target>YAML ਟੈਟੂ ਕਲਾ ਦੇ ਬਾਅਦ flattening.</target></trans-unit>
+      <trans-unit id="ender.translation.file_unreadable" xml:space="preserve"><source>The translation file is missing or unreadable.</source><target>ਫਾਇਲ ਨੂੰ ਡਾਊਨਲੋਡ ਕਰਨ ਦੀ ਲੋੜ ਹੈ, ਜੋ ਕਿ ਨਹੀ ਹੈ ਜ ਨਹੀ ਹੈ.</target></trans-unit>
+      <trans-unit id="ender.translation.read_failed" xml:space="preserve"><source>The translation file could not be read.</source><target>ਫਾਇਲ ਨੂੰ ਟੈਸਟ ਕੀਤਾ ਜਾ ਸਕਦਾ ਹੈ.</target></trans-unit>
+      <trans-unit id="ender.translation.format_unsupported" xml:space="preserve"><source>This translation format is unsupported.</source><target>ਇਸ ਪ੍ਰਸਿੱਧ ਪ੍ਰਸਿੱਧ ਪ੍ਰਸਿੱਧ ਪ੍ਰਸਿੱਧ ਪ੍ਰਸਿੱਧ ਹੈ.</target></trans-unit>
+      <trans-unit id="ender.translation.entries_invalid" xml:space="preserve"><source>Translation entries must map text keys to text.</source><target>ਟਿੱਪਣੀ ਨੂੰ ਟਿੱਪਣੀ ਨੂੰ ਟਿੱਪਣੀ ਨੂੰ ਟਿੱਪਣੀ ਨੂੰ ਟਿੱਪਣੀ ਨੂੰ ਟਿੱਪਣੀ ਨੂੰ ਟਿੱਪਣੀ ਨੂੰ ਟਿੱਪਣੀ ਨੂੰ.</target></trans-unit>
+      <trans-unit id="ender.translation.json_invalid" xml:space="preserve"><source>The JSON translation catalogue is invalid.</source><target>JSON ਟੈਟੂ ਕਲਾਸ ਨਹੀ ਹੈ.</target></trans-unit>
+      <trans-unit id="ender.translation.json_root_invalid" xml:space="preserve"><source>A JSON object of translations is required.</source><target>ਇੱਕ JSON ਆਟੋਮੈਟਿਕ ਆਟੋਮੈਟਿਕ ਆਟੋਮੈਟਿਕ ਆਟੋਮੈਟਿਕ ਆਟੋਮੈਟਿਕ ਆਟੋਮੈਟਿਕ</target></trans-unit>
+      <trans-unit id="ender.translation.xml_root_invalid" xml:space="preserve"><source>The XML translation catalogue has an invalid root element.</source><target>XML ਟੈਟੂ ਕਲਾਸ &#x27;ਤੇ ਇੱਕ ਨੁਕਸਾਨ ਰੌਸ਼ਨੀ ਨੁਕਸਾਨ ਹੈ.</target></trans-unit>
+      <trans-unit id="ender.translation.xml_key_missing" xml:space="preserve"><source>An XML translation key is missing.</source><target>ਇੱਕ XML ਟੈਟੂ ਕੂਕੀ ਨੂੰ ਛੇਤੀ ਹੈ.</target></trans-unit>
+      <trans-unit id="ender.translation.xml_key_duplicate" xml:space="preserve"><source>The XML catalogue contains a duplicate translation key.</source><target>XML ਕਲਾਸ ਵਿੱਚ ਇੱਕ ਡਬਲਿਟ ਟੈਟੂ ਕਲਾਸ ਸ਼ਾਮਲ ਹੈ.</target></trans-unit>
+      <trans-unit id="ender.translation.xml_nested_entry" xml:space="preserve"><source>Nested XML translation entries are unsupported.</source><target>ਨਕਸ਼ੇ ਨਕਸ਼ੇ ਨਕਸ਼ੇ ਨਕਸ਼ੇ ਨਕਸ਼ੇ ਨਕਸ਼ੇ ਨਕਸ਼ੇ</target></trans-unit>
+      <trans-unit id="ender.translation.xliff_root_invalid" xml:space="preserve"><source>An XLIFF document is required.</source><target>XLIFF ਸਰਟੀਫਿਕੇਟ ਦੀ ਲੋੜ ਹੈ.</target></trans-unit>
+      <trans-unit id="ender.translation.xliff_read_failed" xml:space="preserve"><source>The XLIFF units could not be read.</source><target>XLIFF ਇੰਟਰਨੈਸ਼ਨ ਨੂੰ ਪੜ੍ਹਿਆ ਜਾ ਸਕਦਾ ਹੈ.</target></trans-unit>
+      <trans-unit id="ender.translation.xliff_unit_invalid" xml:space="preserve"><source>An XLIFF unit is invalid.</source><target>ਇੱਕ XLIFF ਇੰਟਰਨੈਸ਼ਨ ਨਹੀ ਹੈ.</target></trans-unit>
+      <trans-unit id="ender.translation.xliff_key_duplicate" xml:space="preserve"><source>The XLIFF catalogue contains a duplicate key.</source><target>XLIFF ਕਲਾਸ ਵਿੱਚ ਇੱਕ ਡਬਲਿਟ ਕਲਾਸ ਸ਼ਾਮਲ ਹੈ.</target></trans-unit>
+      <trans-unit id="ender.translation.xml_extension_missing" xml:space="preserve"><source>XML and XLIFF require the PHP DOM extension.</source><target>XML ਅਤੇ XLIFF PHP DOM ਵਿਕਾਸ ਦੀ ਲੋੜ ਹੈ.</target></trans-unit>
+      <trans-unit id="ender.translation.xml_parse_failed" xml:space="preserve"><source>The XML translation catalogue is invalid or unsafe.</source><target>XML ਟੈਟੂ ਕਲਾਸ ਨਹੀ ਹੈ ਜ ਸੁਰੱਖਿਆ ਹੈ.</target></trans-unit>
+    </body>
+  </file>
+</xliff>

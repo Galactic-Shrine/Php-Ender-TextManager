@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="is" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.translation.parameters_invalid" xml:space="preserve"><source>A translation parameter is invalid.</source><target>Áætlun um þýðingu er óþekkt.</target></trans-unit>
+      <trans-unit id="ender.translation.icu_extension_missing" xml:space="preserve"><source>Formatting ICU translations requires the PHP Intl extension.</source><target>Til að forma ICU þýðingar krefjast PHP Intl útbreiðslu.</target></trans-unit>
+      <trans-unit id="ender.translation.icu_invalid" xml:space="preserve"><source>The ICU translation is invalid.</source><target>Þróun ICU er óþarfa.</target></trans-unit>
+      <trans-unit id="ender.translation.filename_invalid" xml:space="preserve"><source>The translation catalogue name is invalid.</source><target>Námann á þýðingskálaginu er óþekkt.</target></trans-unit>
+      <trans-unit id="ender.translation.value_invalid" xml:space="preserve"><source>A translation value must be text.</source><target>Tölutækið verður að vera text.</target></trans-unit>
+      <trans-unit id="ender.translation.directory_unreadable" xml:space="preserve"><source>The translation directory is missing or unreadable.</source><target>Tölutölutölutölutölutölutölutölutölutölutölutölutölutölutölutölutölutölutölutölutölutölutölutölutölutölut.</target></trans-unit>
+      <trans-unit id="ender.translation.catalogue_format_unsupported" xml:space="preserve"><source>This catalogue format is unsupported.</source><target>Þessar katalogar eru ekki stuðlaðir.</target></trans-unit>
+      <trans-unit id="ender.translation.directory_scan_failed" xml:space="preserve"><source>The translation directory could not be scanned.</source><target>Áætlun um þýðingu var ekki hægt að skanna.</target></trans-unit>
+      <trans-unit id="ender.translation.catalogue_missing" xml:space="preserve"><source>No matching translation catalogue was found.</source><target>Ekki var fundið viðeigandi þýðingskálag.</target></trans-unit>
+      <trans-unit id="ender.translation.locale_invalid" xml:space="preserve"><source>The language code is invalid.</source><target>Sjálf er tungumálskódurinn óþekkt.</target></trans-unit>
+      <trans-unit id="ender.translation.key_invalid" xml:space="preserve"><source>A translation key is invalid.</source><target>Öll þýðingu er óþægilegt.</target></trans-unit>
+      <trans-unit id="ender.translation.domain_invalid" xml:space="preserve"><source>The translation domain is invalid.</source><target>Áætlun á þýðingu er óþekkt.</target></trans-unit>
+      <trans-unit id="ender.translation.yaml_extension_missing" xml:space="preserve"><source>YAML translation catalogues require the PHP YAML extension.</source><target>YAML þýðingskálagum þurfa PHP YAML útbreytingu.</target></trans-unit>
+      <trans-unit id="ender.translation.yaml_setting_unsafe" xml:space="preserve"><source>A PHP YAML decoder setting is unsafe.</source><target>A PHP YAML decoder setting er óhyggð.</target></trans-unit>
+      <trans-unit id="ender.translation.yaml_document_invalid" xml:space="preserve"><source>The YAML document has an unsupported encoding or size.</source><target>YAML-dokumentin hefur óþekkt skrá eða stærð.</target></trans-unit>
+      <trans-unit id="ender.translation.yaml_custom_tags" xml:space="preserve"><source>Custom YAML tag directives are forbidden.</source><target>YAML reikningarnar eru bannað.</target></trans-unit>
+      <trans-unit id="ender.translation.yaml_not_string" xml:space="preserve"><source>A YAML value must be text.</source><target>YAML verð verður að vera texta.</target></trans-unit>
+      <trans-unit id="ender.translation.yaml_string_limit" xml:space="preserve"><source>The YAML catalogue contains too many strings.</source><target>YAML söfnuðinn inniheldur of mörg strönd.</target></trans-unit>
+      <trans-unit id="ender.translation.yaml_mapping_expected" xml:space="preserve"><source>A YAML translation mapping is required.</source><target>Það er nauðsynlegt að YAML þýðingu mapping.</target></trans-unit>
+      <trans-unit id="ender.translation.yaml_entry_limit" xml:space="preserve"><source>The YAML catalogue contains too many entries.</source><target>The YAML katalógin inniheldur of mörg inngangur.</target></trans-unit>
+      <trans-unit id="ender.translation.yaml_merge_forbidden" xml:space="preserve"><source>YAML merges are forbidden in translation catalogues.</source><target>YAML samskipti eru bannað í þýðingskálagum.</target></trans-unit>
+      <trans-unit id="ender.translation.yaml_alias_forbidden" xml:space="preserve"><source>YAML aliases are forbidden in translation catalogues.</source><target>YAML aliases eru bannað í þýðingskálagum.</target></trans-unit>
+      <trans-unit id="ender.translation.yaml_parse_failed" xml:space="preserve"><source>The YAML translation catalogue is invalid.</source><target>YAML þýðingskálagurinn er neikvæð.</target></trans-unit>
+      <trans-unit id="ender.translation.yaml_single_mapping" xml:space="preserve"><source>The catalogue must contain a single YAML mapping.</source><target>Áætlunin verður að innihalda einn YAML mapping.</target></trans-unit>
+      <trans-unit id="ender.translation.yaml_depth_limit" xml:space="preserve"><source>The YAML catalogue exceeds {limit} levels.</source><target>YAML sögu er yfir {limit} stig.</target></trans-unit>
+      <trans-unit id="ender.translation.yaml_key_missing" xml:space="preserve"><source>A YAML key must be nonempty text.</source><target>YAML key ætti að vera óþægilegt texti.</target></trans-unit>
+      <trans-unit id="ender.translation.yaml_key_invalid" xml:space="preserve"><source>A YAML translation key is invalid.</source><target>A YAML þýðingu key er óþekkt.</target></trans-unit>
+      <trans-unit id="ender.translation.yaml_key_duplicate" xml:space="preserve"><source>The YAML catalogue contains a duplicate translation key.</source><target>YAML söfnuðinn inniheldur duplicate þýðingu key.</target></trans-unit>
+      <trans-unit id="ender.translation.yaml_value_invalid" xml:space="preserve"><source>A YAML translation must be text or a mapping of strings.</source><target>YAML þýðingu verður að vera texta eða mapping stringa.</target></trans-unit>
+      <trans-unit id="ender.translation.yaml_key_collision" xml:space="preserve"><source>YAML translation keys collide after flattening.</source><target>YAML þýðingu lykill stökk eftir flattingu.</target></trans-unit>
+      <trans-unit id="ender.translation.file_unreadable" xml:space="preserve"><source>The translation file is missing or unreadable.</source><target>Tölutölutölutölutölutölutölutölutölutölutölutölutölutölutölutölutölutölutölutölutölutölutölut.</target></trans-unit>
+      <trans-unit id="ender.translation.read_failed" xml:space="preserve"><source>The translation file could not be read.</source><target>Þessar þýðingar voru ekki hægt að lesa.</target></trans-unit>
+      <trans-unit id="ender.translation.format_unsupported" xml:space="preserve"><source>This translation format is unsupported.</source><target>Þessar þýðingar eru ekki stuðlaðir.</target></trans-unit>
+      <trans-unit id="ender.translation.entries_invalid" xml:space="preserve"><source>Translation entries must map text keys to text.</source><target>Tölutölutölutölutölutölutölutölutölutölutölutölutölutölutölutölutölut.</target></trans-unit>
+      <trans-unit id="ender.translation.json_invalid" xml:space="preserve"><source>The JSON translation catalogue is invalid.</source><target>JSON þýðingskálagurinn er óþekkt.</target></trans-unit>
+      <trans-unit id="ender.translation.json_root_invalid" xml:space="preserve"><source>A JSON object of translations is required.</source><target>Það er nauðsynlegt að hafa JSON hlut af þýðingum.</target></trans-unit>
+      <trans-unit id="ender.translation.xml_root_invalid" xml:space="preserve"><source>The XML translation catalogue has an invalid root element.</source><target>XML þýðingskálaginn hefur óþekkt rótun.</target></trans-unit>
+      <trans-unit id="ender.translation.xml_key_missing" xml:space="preserve"><source>An XML translation key is missing.</source><target>XML þýðingu key er saknað.</target></trans-unit>
+      <trans-unit id="ender.translation.xml_key_duplicate" xml:space="preserve"><source>The XML catalogue contains a duplicate translation key.</source><target>XML-skálaginn er með duplicate þýðingu key.</target></trans-unit>
+      <trans-unit id="ender.translation.xml_nested_entry" xml:space="preserve"><source>Nested XML translation entries are unsupported.</source><target>Nestið XML þýðingar er ekki stuðlað.</target></trans-unit>
+      <trans-unit id="ender.translation.xliff_root_invalid" xml:space="preserve"><source>An XLIFF document is required.</source><target>Það er nauðsynlegt XLIFF skýrsluna.</target></trans-unit>
+      <trans-unit id="ender.translation.xliff_read_failed" xml:space="preserve"><source>The XLIFF units could not be read.</source><target>The XLIFF einingar gætu ekki lesið.</target></trans-unit>
+      <trans-unit id="ender.translation.xliff_unit_invalid" xml:space="preserve"><source>An XLIFF unit is invalid.</source><target>XLIFF einkefni er óþekkt.</target></trans-unit>
+      <trans-unit id="ender.translation.xliff_key_duplicate" xml:space="preserve"><source>The XLIFF catalogue contains a duplicate key.</source><target>The XLIFF katalógin inniheldur duplicate key.</target></trans-unit>
+      <trans-unit id="ender.translation.xml_extension_missing" xml:space="preserve"><source>XML and XLIFF require the PHP DOM extension.</source><target>XML og XLIFF þurfa PHP DOM útbreytingu.</target></trans-unit>
+      <trans-unit id="ender.translation.xml_parse_failed" xml:space="preserve"><source>The XML translation catalogue is invalid or unsafe.</source><target>XML þýðingskálagurinn er óþekkt eða óþekkt.</target></trans-unit>
+    </body>
+  </file>
+</xliff>

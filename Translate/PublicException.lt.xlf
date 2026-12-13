@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="lt" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.translation.parameters_invalid" xml:space="preserve"><source>A translation parameter is invalid.</source><target>Vertimo parametras neteisingas.</target></trans-unit>
+      <trans-unit id="ender.translation.icu_extension_missing" xml:space="preserve"><source>Formatting ICU translations requires the PHP Intl extension.</source><target>Formuojant ICU vertimus, reikia PHP Intl pratęsti.</target></trans-unit>
+      <trans-unit id="ender.translation.icu_invalid" xml:space="preserve"><source>The ICU translation is invalid.</source><target>ICU vertimas neteisingas.</target></trans-unit>
+      <trans-unit id="ender.translation.filename_invalid" xml:space="preserve"><source>The translation catalogue name is invalid.</source><target>Vertimo katalogo pavadinimas neteisingas.</target></trans-unit>
+      <trans-unit id="ender.translation.value_invalid" xml:space="preserve"><source>A translation value must be text.</source><target>Vertimo reikšmė turi būti tekstas.</target></trans-unit>
+      <trans-unit id="ender.translation.directory_unreadable" xml:space="preserve"><source>The translation directory is missing or unreadable.</source><target>Trūksta vertimo aplanko arba jis neįskaitomas.</target></trans-unit>
+      <trans-unit id="ender.translation.catalogue_format_unsupported" xml:space="preserve"><source>This catalogue format is unsupported.</source><target>@ info: whatsthis</target></trans-unit>
+      <trans-unit id="ender.translation.directory_scan_failed" xml:space="preserve"><source>The translation directory could not be scanned.</source><target>Nepavyko nuskaityti vertimo aplanko.</target></trans-unit>
+      <trans-unit id="ender.translation.catalogue_missing" xml:space="preserve"><source>No matching translation catalogue was found.</source><target>Nebuvo rastas atitinkamas vertimo katalogas.</target></trans-unit>
+      <trans-unit id="ender.translation.locale_invalid" xml:space="preserve"><source>The language code is invalid.</source><target>Kalbos kodas neteisingas.</target></trans-unit>
+      <trans-unit id="ender.translation.key_invalid" xml:space="preserve"><source>A translation key is invalid.</source><target>Vertimo raktas neteisingas.</target></trans-unit>
+      <trans-unit id="ender.translation.domain_invalid" xml:space="preserve"><source>The translation domain is invalid.</source><target>Vertimo sritis yra netinkama.</target></trans-unit>
+      <trans-unit id="ender.translation.yaml_extension_missing" xml:space="preserve"><source>YAML translation catalogues require the PHP YAML extension.</source><target>YAML vertimo katalogai reikalauja PHP YAML pratęsimo.</target></trans-unit>
+      <trans-unit id="ender.translation.yaml_setting_unsafe" xml:space="preserve"><source>A PHP YAML decoder setting is unsafe.</source><target>PHP YAML dekoderio nustatymas yra nesaugus.</target></trans-unit>
+      <trans-unit id="ender.translation.yaml_document_invalid" xml:space="preserve"><source>The YAML document has an unsupported encoding or size.</source><target>YAML dokumentas turi nepalaikomą koduotę arba dydį.</target></trans-unit>
+      <trans-unit id="ender.translation.yaml_custom_tags" xml:space="preserve"><source>Custom YAML tag directives are forbidden.</source><target>Draudžiama naudoti individualias YAML žymenų direktyvas.</target></trans-unit>
+      <trans-unit id="ender.translation.yaml_not_string" xml:space="preserve"><source>A YAML value must be text.</source><target>YAML reikšmė turi būti tekstas.</target></trans-unit>
+      <trans-unit id="ender.translation.yaml_string_limit" xml:space="preserve"><source>The YAML catalogue contains too many strings.</source><target>YAML kataloge yra per daug eilučių.</target></trans-unit>
+      <trans-unit id="ender.translation.yaml_mapping_expected" xml:space="preserve"><source>A YAML translation mapping is required.</source><target>YAML vertimo schema yra būtina.</target></trans-unit>
+      <trans-unit id="ender.translation.yaml_entry_limit" xml:space="preserve"><source>The YAML catalogue contains too many entries.</source><target>YAML kataloge yra per daug įrašų.</target></trans-unit>
+      <trans-unit id="ender.translation.yaml_merge_forbidden" xml:space="preserve"><source>YAML merges are forbidden in translation catalogues.</source><target>YAML susiliejimai yra draudžiami vertimo kataloguose.</target></trans-unit>
+      <trans-unit id="ender.translation.yaml_alias_forbidden" xml:space="preserve"><source>YAML aliases are forbidden in translation catalogues.</source><target>YAML slapyvardžiai yra draudžiami vertimo kataloguose.</target></trans-unit>
+      <trans-unit id="ender.translation.yaml_parse_failed" xml:space="preserve"><source>The YAML translation catalogue is invalid.</source><target>YAML vertimo katalogas yra netinkamas.</target></trans-unit>
+      <trans-unit id="ender.translation.yaml_single_mapping" xml:space="preserve"><source>The catalogue must contain a single YAML mapping.</source><target>Kataloge turi būti vienas YAML kartografavimas.</target></trans-unit>
+      <trans-unit id="ender.translation.yaml_depth_limit" xml:space="preserve"><source>The YAML catalogue exceeds {limit} levels.</source><target>YAML katalogas viršija {limit} lygius.</target></trans-unit>
+      <trans-unit id="ender.translation.yaml_key_missing" xml:space="preserve"><source>A YAML key must be nonempty text.</source><target>YAML raktas turi būti tuščias tekstas.</target></trans-unit>
+      <trans-unit id="ender.translation.yaml_key_invalid" xml:space="preserve"><source>A YAML translation key is invalid.</source><target>YAML vertimo raktas yra netinkamas.</target></trans-unit>
+      <trans-unit id="ender.translation.yaml_key_duplicate" xml:space="preserve"><source>The YAML catalogue contains a duplicate translation key.</source><target>YAML kataloge yra dvigubas vertimo raktas.</target></trans-unit>
+      <trans-unit id="ender.translation.yaml_value_invalid" xml:space="preserve"><source>A YAML translation must be text or a mapping of strings.</source><target>YAML vertimas turi būti tekstas arba eilučių kartografavimas.</target></trans-unit>
+      <trans-unit id="ender.translation.yaml_key_collision" xml:space="preserve"><source>YAML translation keys collide after flattening.</source><target>YAML vertimo raktai susiduria po sulyginimo.</target></trans-unit>
+      <trans-unit id="ender.translation.file_unreadable" xml:space="preserve"><source>The translation file is missing or unreadable.</source><target>Trūksta vertimo bylos arba ji neįskaitoma.</target></trans-unit>
+      <trans-unit id="ender.translation.read_failed" xml:space="preserve"><source>The translation file could not be read.</source><target>Nepavyko perskaityti vertimo bylos.</target></trans-unit>
+      <trans-unit id="ender.translation.format_unsupported" xml:space="preserve"><source>This translation format is unsupported.</source><target>Vertimo formatas nepalaikomas.</target></trans-unit>
+      <trans-unit id="ender.translation.entries_invalid" xml:space="preserve"><source>Translation entries must map text keys to text.</source><target>Vertimo įrašai turi pavaizduoti teksto raktus.</target></trans-unit>
+      <trans-unit id="ender.translation.json_invalid" xml:space="preserve"><source>The JSON translation catalogue is invalid.</source><target>JSON vertimo katalogas yra netinkamas.</target></trans-unit>
+      <trans-unit id="ender.translation.json_root_invalid" xml:space="preserve"><source>A JSON object of translations is required.</source><target>JSON vertimų objektas yra būtinas.</target></trans-unit>
+      <trans-unit id="ender.translation.xml_root_invalid" xml:space="preserve"><source>The XML translation catalogue has an invalid root element.</source><target>XML vertimo katalogas turi netinkamą šakninį elementą.</target></trans-unit>
+      <trans-unit id="ender.translation.xml_key_missing" xml:space="preserve"><source>An XML translation key is missing.</source><target>Trūksta XML vertimo rakto.</target></trans-unit>
+      <trans-unit id="ender.translation.xml_key_duplicate" xml:space="preserve"><source>The XML catalogue contains a duplicate translation key.</source><target>XML kataloge yra dvigubas vertimo raktas.</target></trans-unit>
+      <trans-unit id="ender.translation.xml_nested_entry" xml:space="preserve"><source>Nested XML translation entries are unsupported.</source><target>Nased XML vertimo įrašai yra nepalaikomi.</target></trans-unit>
+      <trans-unit id="ender.translation.xliff_root_invalid" xml:space="preserve"><source>An XLIFF document is required.</source><target>XLIFF dokumentas reikalingas.</target></trans-unit>
+      <trans-unit id="ender.translation.xliff_read_failed" xml:space="preserve"><source>The XLIFF units could not be read.</source><target>XLiFF vienetai negalėjo būti perskaityti.</target></trans-unit>
+      <trans-unit id="ender.translation.xliff_unit_invalid" xml:space="preserve"><source>An XLIFF unit is invalid.</source><target>XLiFF įrenginys neteisingas.</target></trans-unit>
+      <trans-unit id="ender.translation.xliff_key_duplicate" xml:space="preserve"><source>The XLIFF catalogue contains a duplicate key.</source><target>XLIFF kataloge yra dvigubas raktas.</target></trans-unit>
+      <trans-unit id="ender.translation.xml_extension_missing" xml:space="preserve"><source>XML and XLIFF require the PHP DOM extension.</source><target>XML ir XLiFF reikalauja PHP DOM pratęsimo.</target></trans-unit>
+      <trans-unit id="ender.translation.xml_parse_failed" xml:space="preserve"><source>The XML translation catalogue is invalid or unsafe.</source><target>XML vertimo katalogas yra netinkamas arba nesaugus.</target></trans-unit>
+    </body>
+  </file>
+</xliff>

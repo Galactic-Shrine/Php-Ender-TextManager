@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="az" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.translation.parameters_invalid" xml:space="preserve"><source>A translation parameter is invalid.</source><target>Bir çeviri parametrləri qeyd edir.</target></trans-unit>
+      <trans-unit id="ender.translation.icu_extension_missing" xml:space="preserve"><source>Formatting ICU translations requires the PHP Intl extension.</source><target>ICU çevirilərin formalaşması PHP-nin uzatmasını dəstəyir.</target></trans-unit>
+      <trans-unit id="ender.translation.icu_invalid" xml:space="preserve"><source>The ICU translation is invalid.</source><target>ICU çevirici qeyd edir.</target></trans-unit>
+      <trans-unit id="ender.translation.filename_invalid" xml:space="preserve"><source>The translation catalogue name is invalid.</source><target>Müəlliflik kataloq adı qeyd edir.</target></trans-unit>
+      <trans-unit id="ender.translation.value_invalid" xml:space="preserve"><source>A translation value must be text.</source><target>Bir çeviri dəyəri məhsul olmalıdır.</target></trans-unit>
+      <trans-unit id="ender.translation.directory_unreadable" xml:space="preserve"><source>The translation directory is missing or unreadable.</source><target>Müəlliflik kateqoriyası qorunur.</target></trans-unit>
+      <trans-unit id="ender.translation.catalogue_format_unsupported" xml:space="preserve"><source>This catalogue format is unsupported.</source><target>Bu kataloq formatı dəstəklənir.</target></trans-unit>
+      <trans-unit id="ender.translation.directory_scan_failed" xml:space="preserve"><source>The translation directory could not be scanned.</source><target>Müəlliflik faylları taranmış ola bilər.</target></trans-unit>
+      <trans-unit id="ender.translation.catalogue_missing" xml:space="preserve"><source>No matching translation catalogue was found.</source><target>No uyğun çeviri kataloq tapılmışdır.</target></trans-unit>
+      <trans-unit id="ender.translation.locale_invalid" xml:space="preserve"><source>The language code is invalid.</source><target>Dil kodu qeyd olunur.</target></trans-unit>
+      <trans-unit id="ender.translation.key_invalid" xml:space="preserve"><source>A translation key is invalid.</source><target>Müəlliflik məhsulları qeyd olunur.</target></trans-unit>
+      <trans-unit id="ender.translation.domain_invalid" xml:space="preserve"><source>The translation domain is invalid.</source><target>Müəlliflik domen adı qeydiyyatdan keçirilir.</target></trans-unit>
+      <trans-unit id="ender.translation.yaml_extension_missing" xml:space="preserve"><source>YAML translation catalogues require the PHP YAML extension.</source><target>YAML çeviri kataloqları PHP YAML uzantısını edir.</target></trans-unit>
+      <trans-unit id="ender.translation.yaml_setting_unsafe" xml:space="preserve"><source>A PHP YAML decoder setting is unsafe.</source><target>PHP YAML decoder konfransı xüsusiyyətsizdir.</target></trans-unit>
+      <trans-unit id="ender.translation.yaml_document_invalid" xml:space="preserve"><source>The YAML document has an unsupported encoding or size.</source><target>YAML səhifənin dəstəkləndirilməsi və ya ölçüsü var.</target></trans-unit>
+      <trans-unit id="ender.translation.yaml_custom_tags" xml:space="preserve"><source>Custom YAML tag directives are forbidden.</source><target>Xüsusi YAML tag direktorular mövcuddur.</target></trans-unit>
+      <trans-unit id="ender.translation.yaml_not_string" xml:space="preserve"><source>A YAML value must be text.</source><target>YAML dəyəri məhsul olmalıdır.</target></trans-unit>
+      <trans-unit id="ender.translation.yaml_string_limit" xml:space="preserve"><source>The YAML catalogue contains too many strings.</source><target>YAML kataloq çox səfər var.</target></trans-unit>
+      <trans-unit id="ender.translation.yaml_mapping_expected" xml:space="preserve"><source>A YAML translation mapping is required.</source><target>YAML çeviri xidməti tələb olunur.</target></trans-unit>
+      <trans-unit id="ender.translation.yaml_entry_limit" xml:space="preserve"><source>The YAML catalogue contains too many entries.</source><target>YAML kataloq çox giriş var.</target></trans-unit>
+      <trans-unit id="ender.translation.yaml_merge_forbidden" xml:space="preserve"><source>YAML merges are forbidden in translation catalogues.</source><target>YAML birləşdirilməsi çeviri kataloqlarında mövcuddur.</target></trans-unit>
+      <trans-unit id="ender.translation.yaml_alias_forbidden" xml:space="preserve"><source>YAML aliases are forbidden in translation catalogues.</source><target>YAML aliaseslər çeviri kataloqlarında mövcuddur.</target></trans-unit>
+      <trans-unit id="ender.translation.yaml_parse_failed" xml:space="preserve"><source>The YAML translation catalogue is invalid.</source><target>YAML tərcümə kataloqları qeyd edir.</target></trans-unit>
+      <trans-unit id="ender.translation.yaml_single_mapping" xml:space="preserve"><source>The catalogue must contain a single YAML mapping.</source><target>Kataloq bir YAML xəritəsi olmalıdır.</target></trans-unit>
+      <trans-unit id="ender.translation.yaml_depth_limit" xml:space="preserve"><source>The YAML catalogue exceeds {limit} levels.</source><target>YAML kataloq {limit} səviyyədən çoxdur.</target></trans-unit>
+      <trans-unit id="ender.translation.yaml_key_missing" xml:space="preserve"><source>A YAML key must be nonempty text.</source><target>YAML əsas qeyd etmək lazımdır.</target></trans-unit>
+      <trans-unit id="ender.translation.yaml_key_invalid" xml:space="preserve"><source>A YAML translation key is invalid.</source><target>YAML çeviricinin əsassı qeyd edir.</target></trans-unit>
+      <trans-unit id="ender.translation.yaml_key_duplicate" xml:space="preserve"><source>The YAML catalogue contains a duplicate translation key.</source><target>YAML kateqoriyası bir resept əsas daxildir.</target></trans-unit>
+      <trans-unit id="ender.translation.yaml_value_invalid" xml:space="preserve"><source>A YAML translation must be text or a mapping of strings.</source><target>YAML çevirici məhsul və ya stringlərin bir xəritəsi olmalıdır.</target></trans-unit>
+      <trans-unit id="ender.translation.yaml_key_collision" xml:space="preserve"><source>YAML translation keys collide after flattening.</source><target>YAML çeviri anahtarları düztening sonra çarpar.</target></trans-unit>
+      <trans-unit id="ender.translation.file_unreadable" xml:space="preserve"><source>The translation file is missing or unreadable.</source><target>Müəlliflik faylları qeyd olunub və ya təhlükəsizdir.</target></trans-unit>
+      <trans-unit id="ender.translation.read_failed" xml:space="preserve"><source>The translation file could not be read.</source><target>Müəlliflik faylları oxu bilməzdi.</target></trans-unit>
+      <trans-unit id="ender.translation.format_unsupported" xml:space="preserve"><source>This translation format is unsupported.</source><target>Bu çeviri formatı dəstəklənir.</target></trans-unit>
+      <trans-unit id="ender.translation.entries_invalid" xml:space="preserve"><source>Translation entries must map text keys to text.</source><target>Translation girişlər məhsulları mövcuddur.</target></trans-unit>
+      <trans-unit id="ender.translation.json_invalid" xml:space="preserve"><source>The JSON translation catalogue is invalid.</source><target>JSON sədri kateqoriyası qeyd edir.</target></trans-unit>
+      <trans-unit id="ender.translation.json_root_invalid" xml:space="preserve"><source>A JSON object of translations is required.</source><target>A JSON şəkillərin hesablanması tələb olunur.</target></trans-unit>
+      <trans-unit id="ender.translation.xml_root_invalid" xml:space="preserve"><source>The XML translation catalogue has an invalid root element.</source><target>XML çeviri kataloq qüvvəsiz kök elementi var.</target></trans-unit>
+      <trans-unit id="ender.translation.xml_key_missing" xml:space="preserve"><source>An XML translation key is missing.</source><target>XML çeviri məsləhəti açar eksikdir.</target></trans-unit>
+      <trans-unit id="ender.translation.xml_key_duplicate" xml:space="preserve"><source>The XML catalogue contains a duplicate translation key.</source><target>XML kateqoriyası bir resept əsas daxildir.</target></trans-unit>
+      <trans-unit id="ender.translation.xml_nested_entry" xml:space="preserve"><source>Nested XML translation entries are unsupported.</source><target>Nested XML çeviri girişləri dəstəklənir.</target></trans-unit>
+      <trans-unit id="ender.translation.xliff_root_invalid" xml:space="preserve"><source>An XLIFF document is required.</source><target>XLIFF məlumat lazımdır.</target></trans-unit>
+      <trans-unit id="ender.translation.xliff_read_failed" xml:space="preserve"><source>The XLIFF units could not be read.</source><target>XLIFF bölmələri oxu bilməzdi.</target></trans-unit>
+      <trans-unit id="ender.translation.xliff_unit_invalid" xml:space="preserve"><source>An XLIFF unit is invalid.</source><target>XLIFF bölməsi qeyd olunur.</target></trans-unit>
+      <trans-unit id="ender.translation.xliff_key_duplicate" xml:space="preserve"><source>The XLIFF catalogue contains a duplicate key.</source><target>XLIFF kataloq bir əsas daxildir.</target></trans-unit>
+      <trans-unit id="ender.translation.xml_extension_missing" xml:space="preserve"><source>XML and XLIFF require the PHP DOM extension.</source><target>XML və XLIFF PHP DOM uzantısını edir.</target></trans-unit>
+      <trans-unit id="ender.translation.xml_parse_failed" xml:space="preserve"><source>The XML translation catalogue is invalid or unsafe.</source><target>XML çeviri kataloq qeydiyyatdan keçmiş və ya xüsusi deyil.</target></trans-unit>
+    </body>
+  </file>
+</xliff>

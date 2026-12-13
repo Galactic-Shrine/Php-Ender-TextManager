@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="ar" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.translation.parameters_invalid" xml:space="preserve"><source>A translation parameter is invalid.</source><target>بارامتر ترجمة غير صحيح</target></trans-unit>
+      <trans-unit id="ender.translation.icu_extension_missing" xml:space="preserve"><source>Formatting ICU translations requires the PHP Intl extension.</source><target>ويتطلب إعداد ترجمات وحدة العناية المركزة الدولية تمديداً لنظام PHP Intl.</target></trans-unit>
+      <trans-unit id="ender.translation.icu_invalid" xml:space="preserve"><source>The ICU translation is invalid.</source><target>ترجمة وحدة العناية المركزة غير صحيحة.</target></trans-unit>
+      <trans-unit id="ender.translation.filename_invalid" xml:space="preserve"><source>The translation catalogue name is invalid.</source><target>اسم فهرس الترجمة غير صحيح.</target></trans-unit>
+      <trans-unit id="ender.translation.value_invalid" xml:space="preserve"><source>A translation value must be text.</source><target>ويجب أن تكون قيمة الترجمة النصية.</target></trans-unit>
+      <trans-unit id="ender.translation.directory_unreadable" xml:space="preserve"><source>The translation directory is missing or unreadable.</source><target>دليل الترجمة مفقود أو غير قابل للقراءة</target></trans-unit>
+      <trans-unit id="ender.translation.catalogue_format_unsupported" xml:space="preserve"><source>This catalogue format is unsupported.</source><target>هذا الشكل غير مدعوم.</target></trans-unit>
+      <trans-unit id="ender.translation.directory_scan_failed" xml:space="preserve"><source>The translation directory could not be scanned.</source><target>لا يمكن مسح دليل الترجمة.</target></trans-unit>
+      <trans-unit id="ender.translation.catalogue_missing" xml:space="preserve"><source>No matching translation catalogue was found.</source><target>لم يعثر على فهرس ترجمة متطابق</target></trans-unit>
+      <trans-unit id="ender.translation.locale_invalid" xml:space="preserve"><source>The language code is invalid.</source><target>رمز اللغة غير صحيح.</target></trans-unit>
+      <trans-unit id="ender.translation.key_invalid" xml:space="preserve"><source>A translation key is invalid.</source><target>مفتاح الترجمة غير صحيح</target></trans-unit>
+      <trans-unit id="ender.translation.domain_invalid" xml:space="preserve"><source>The translation domain is invalid.</source><target>ومجال الترجمة غير صحيح.</target></trans-unit>
+      <trans-unit id="ender.translation.yaml_extension_missing" xml:space="preserve"><source>YAML translation catalogues require the PHP YAML extension.</source><target>وتقتضي فهرس الترجمة التحريرية في YAML تمديداً لنظام PHP YAML.</target></trans-unit>
+      <trans-unit id="ender.translation.yaml_setting_unsafe" xml:space="preserve"><source>A PHP YAML decoder setting is unsafe.</source><target>إنّ مَنْشِرُ ديكور PHP YAML غير آمن.</target></trans-unit>
+      <trans-unit id="ender.translation.yaml_document_invalid" xml:space="preserve"><source>The YAML document has an unsupported encoding or size.</source><target>ترميز مستند YAML أو حجمه غير مدعوم.</target></trans-unit>
+      <trans-unit id="ender.translation.yaml_custom_tags" xml:space="preserve"><source>Custom YAML tag directives are forbidden.</source><target>تعليمات العواصم (يام) ممنوعة</target></trans-unit>
+      <trans-unit id="ender.translation.yaml_not_string" xml:space="preserve"><source>A YAML value must be text.</source><target>ولا بد أن تكون قيمة اليام إل نصاً.</target></trans-unit>
+      <trans-unit id="ender.translation.yaml_string_limit" xml:space="preserve"><source>The YAML catalogue contains too many strings.</source><target>فهرس YAML يحتوي على الكثير من الخيوط.</target></trans-unit>
+      <trans-unit id="ender.translation.yaml_mapping_expected" xml:space="preserve"><source>A YAML translation mapping is required.</source><target>ولا بد من وضع خريطة لترجمة YAML.</target></trans-unit>
+      <trans-unit id="ender.translation.yaml_entry_limit" xml:space="preserve"><source>The YAML catalogue contains too many entries.</source><target>فهرس YAML يحتوي على الكثير من القيود.</target></trans-unit>
+      <trans-unit id="ender.translation.yaml_merge_forbidden" xml:space="preserve"><source>YAML merges are forbidden in translation catalogues.</source><target>يُحظر على رِجال &quot;يام إل&quot; في فهرس الترجمة.</target></trans-unit>
+      <trans-unit id="ender.translation.yaml_alias_forbidden" xml:space="preserve"><source>YAML aliases are forbidden in translation catalogues.</source><target>ويحظر استخدام الأسماء المستعارة في فهرس الترجمة.</target></trans-unit>
+      <trans-unit id="ender.translation.yaml_parse_failed" xml:space="preserve"><source>The YAML translation catalogue is invalid.</source><target>فهرس ترجمة YAML غير صحيح.</target></trans-unit>
+      <trans-unit id="ender.translation.yaml_single_mapping" xml:space="preserve"><source>The catalogue must contain a single YAML mapping.</source><target>ويجب أن يتضمن الفهرس رسماً واحداً لرسم خرائط YAML.</target></trans-unit>
+      <trans-unit id="ender.translation.yaml_depth_limit" xml:space="preserve"><source>The YAML catalogue exceeds {limit} levels.</source><target>يتجاوز كتالوج YAML عمق {limit} مستويات.</target></trans-unit>
+      <trans-unit id="ender.translation.yaml_key_missing" xml:space="preserve"><source>A YAML key must be nonempty text.</source><target>لا بد أن مفتاح &quot;يام إل&quot; هو نص غير فارغ.</target></trans-unit>
+      <trans-unit id="ender.translation.yaml_key_invalid" xml:space="preserve"><source>A YAML translation key is invalid.</source><target>مفتاح ترجمة YAML غير صحيح.</target></trans-unit>
+      <trans-unit id="ender.translation.yaml_key_duplicate" xml:space="preserve"><source>The YAML catalogue contains a duplicate translation key.</source><target>وتحتوي فهرس YAML على مفتاح ترجمة مزدوج.</target></trans-unit>
+      <trans-unit id="ender.translation.yaml_value_invalid" xml:space="preserve"><source>A YAML translation must be text or a mapping of strings.</source><target>ويجب أن تكون ترجمة &amp;quot; YAML &amp;quot; نصا أو رسم خرائط للسلاسل.</target></trans-unit>
+      <trans-unit id="ender.translation.yaml_key_collision" xml:space="preserve"><source>YAML translation keys collide after flattening.</source><target>مفاتيح ترجمة YAML تتجمع بعد التسطح.</target></trans-unit>
+      <trans-unit id="ender.translation.file_unreadable" xml:space="preserve"><source>The translation file is missing or unreadable.</source><target>ملف الترجمة مفقود أو غير قابل للقراءة</target></trans-unit>
+      <trans-unit id="ender.translation.read_failed" xml:space="preserve"><source>The translation file could not be read.</source><target>ولا يمكن قراءة ملف الترجمة.</target></trans-unit>
+      <trans-unit id="ender.translation.format_unsupported" xml:space="preserve"><source>This translation format is unsupported.</source><target>ولا يدعم هذا الشكل من أشكال الترجمة التحريرية.</target></trans-unit>
+      <trans-unit id="ender.translation.entries_invalid" xml:space="preserve"><source>Translation entries must map text keys to text.</source><target>ويجب أن ترسم قيود الترجمة مفاتيح النصوص للنص.</target></trans-unit>
+      <trans-unit id="ender.translation.json_invalid" xml:space="preserve"><source>The JSON translation catalogue is invalid.</source><target>كتالوج ترجمة JSON غير صالح.</target></trans-unit>
+      <trans-unit id="ender.translation.json_root_invalid" xml:space="preserve"><source>A JSON object of translations is required.</source><target>يجب توفير الترجمات في كائن JSON.</target></trans-unit>
+      <trans-unit id="ender.translation.xml_root_invalid" xml:space="preserve"><source>The XML translation catalogue has an invalid root element.</source><target>فهرس ترجمة XML له عنصر جذري غير صحيح.</target></trans-unit>
+      <trans-unit id="ender.translation.xml_key_missing" xml:space="preserve"><source>An XML translation key is missing.</source><target>مفتاح ترجمة اكس ميل مفقود</target></trans-unit>
+      <trans-unit id="ender.translation.xml_key_duplicate" xml:space="preserve"><source>The XML catalogue contains a duplicate translation key.</source><target>ويتضمن فهرس XML مفتاح ترجمة مكرر.</target></trans-unit>
+      <trans-unit id="ender.translation.xml_nested_entry" xml:space="preserve"><source>Nested XML translation entries are unsupported.</source><target>ولا تدعم قيود الترجمة التحريرية المحجوزة من طراز XML.</target></trans-unit>
+      <trans-unit id="ender.translation.xliff_root_invalid" xml:space="preserve"><source>An XLIFF document is required.</source><target>وهناك حاجة إلى وثيقة من وثائق هيئة التنسيق المشتركة بين الوكالات.</target></trans-unit>
+      <trans-unit id="ender.translation.xliff_read_failed" xml:space="preserve"><source>The XLIFF units could not be read.</source><target>تعذّرت قراءة وحدات الترجمة في ملف XLIFF.</target></trans-unit>
+      <trans-unit id="ender.translation.xliff_unit_invalid" xml:space="preserve"><source>An XLIFF unit is invalid.</source><target>وحدة (إكس ليف) باطلة</target></trans-unit>
+      <trans-unit id="ender.translation.xliff_key_duplicate" xml:space="preserve"><source>The XLIFF catalogue contains a duplicate key.</source><target>وتحتوي فهرس &amp;quot; زي ليف &amp;quot; على مفتاح مزدوج.</target></trans-unit>
+      <trans-unit id="ender.translation.xml_extension_missing" xml:space="preserve"><source>XML and XLIFF require the PHP DOM extension.</source><target>وتحتاج شركة XML وشركة XLIFF إلى تمديد إدارة الشرطة المدنية.</target></trans-unit>
+      <trans-unit id="ender.translation.xml_parse_failed" xml:space="preserve"><source>The XML translation catalogue is invalid or unsafe.</source><target>فهرس الترجمة غير صحيح أو غير مأمون.</target></trans-unit>
+    </body>
+  </file>
+</xliff>

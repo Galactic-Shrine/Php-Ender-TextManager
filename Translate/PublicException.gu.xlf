@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="gu" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.translation.parameters_invalid" xml:space="preserve"><source>A translation parameter is invalid.</source><target>Translation parameters એ જ રીતે છે કે તે સામાન્ય છે.</target></trans-unit>
+      <trans-unit id="ender.translation.icu_extension_missing" xml:space="preserve"><source>Formatting ICU translations requires the PHP Intl extension.</source><target>ICU translations માટે PHP Intl extensionનો ઉપયોગ કરે છે.</target></trans-unit>
+      <trans-unit id="ender.translation.icu_invalid" xml:space="preserve"><source>The ICU translation is invalid.</source><target>ICU Translation અંદાજિત છે.</target></trans-unit>
+      <trans-unit id="ender.translation.filename_invalid" xml:space="preserve"><source>The translation catalogue name is invalid.</source><target>Translation catalogue name એલર્ટ છે.</target></trans-unit>
+      <trans-unit id="ender.translation.directory_unreadable" xml:space="preserve"><source>The translation directory is missing or unreadable.</source><target>translation directory નહી હોય અથવા નહી હોય.</target></trans-unit>
+      <trans-unit id="ender.translation.catalogue_format_unsupported" xml:space="preserve"><source>This catalogue format is unsupported.</source><target>This catalogue format is not supported. - આ કૉંગ્રેસ કોર્પોરેશન કોર્પોરેશન કોર્પોરેશન કોર્પોરેશન કોર્પોરેશન કોર્પોરેશન</target></trans-unit>
+      <trans-unit id="ender.translation.directory_scan_failed" xml:space="preserve"><source>The translation directory could not be scanned.</source><target>translation directory નક્કી કરવામાં આવે છે.</target></trans-unit>
+      <trans-unit id="ender.translation.catalogue_missing" xml:space="preserve"><source>No matching translation catalogue was found.</source><target>Translation catalogue નક્કી કરવામાં આવી છે.</target></trans-unit>
+      <trans-unit id="ender.translation.locale_invalid" xml:space="preserve"><source>The language code is invalid.</source><target>કૉંગ્રેસના કૉંગ્રેસ કોલેજમાં જનરલ છે.</target></trans-unit>
+      <trans-unit id="ender.translation.key_invalid" xml:space="preserve"><source>A translation key is invalid.</source><target>Translation Key અત્યાર સુધીમાં છે.</target></trans-unit>
+      <trans-unit id="ender.translation.domain_invalid" xml:space="preserve"><source>The translation domain is invalid.</source><target>Translation Domain પણ સામાન્ય છે.</target></trans-unit>
+      <trans-unit id="ender.translation.yaml_setting_unsafe" xml:space="preserve"><source>A PHP YAML decoder setting is unsafe.</source><target>PHP YAML decoder setting એન્જિનિયર છે.</target></trans-unit>
+      <trans-unit id="ender.translation.yaml_document_invalid" xml:space="preserve"><source>The YAML document has an unsupported encoding or size.</source><target>YAML નોટિસ એક સત્તાવાર કુંડળી અથવા કુંડળી છે.</target></trans-unit>
+      <trans-unit id="ender.translation.yaml_custom_tags" xml:space="preserve"><source>Custom YAML tag directives are forbidden.</source><target>YAML ટ્રાન્સફર એન્જિનિયર એન્જિનિયર એન્જિનિયર છે.</target></trans-unit>
+      <trans-unit id="ender.translation.yaml_not_string" xml:space="preserve"><source>A YAML value must be text.</source><target>YAML ઑનલાઇન ઑનલાઇન ઑનલાઇન ઑનલાઇન</target></trans-unit>
+      <trans-unit id="ender.translation.yaml_string_limit" xml:space="preserve"><source>The YAML catalogue contains too many strings.</source><target>YAML કોલેજમાં વધુમાં વધુ કમાણીઓ છે.</target></trans-unit>
+      <trans-unit id="ender.translation.yaml_mapping_expected" xml:space="preserve"><source>A YAML translation mapping is required.</source><target>YAML Translation Mappingની જરૂર છે.</target></trans-unit>
+      <trans-unit id="ender.translation.yaml_entry_limit" xml:space="preserve"><source>The YAML catalogue contains too many entries.</source><target>YAML કોલેજમાં વધુમાં વધુ વિકસાવવામાં આવે છે.</target></trans-unit>
+      <trans-unit id="ender.translation.yaml_merge_forbidden" xml:space="preserve"><source>YAML merges are forbidden in translation catalogues.</source><target>YAML ફ્લાઇટ્સ translation catalogues માં વપરાશકર્તાઓ માટે વપરાશકર્તાઓ માટે વપરાશકર્તાઓ માટે વપરાશકર્તાઓ માટે વપરાશકર્તાઓ માટે વપરાશ.</target></trans-unit>
+      <trans-unit id="ender.translation.yaml_alias_forbidden" xml:space="preserve"><source>YAML aliases are forbidden in translation catalogues.</source><target>YAML કોલેજમાં પ્રકાશિત થયેલ પ્રકાશિત થયેલ પ્રકાશિત થયેલ પ્રકાશિત થયેલ.</target></trans-unit>
+      <trans-unit id="ender.translation.yaml_parse_failed" xml:space="preserve"><source>The YAML translation catalogue is invalid.</source><target>YAML translation catalogue એકાઉન્ટ છે.</target></trans-unit>
+      <trans-unit id="ender.translation.yaml_single_mapping" xml:space="preserve"><source>The catalogue must contain a single YAML mapping.</source><target>કૉંગ્રેસમાં એક YAML Mappingનો સમાવેશ થાય છે.</target></trans-unit>
+      <trans-unit id="ender.translation.yaml_depth_limit" xml:space="preserve"><source>The YAML catalogue exceeds {limit} levels.</source><target>YAML કોલેજ {limit} ઑનલાઇન ઑનલાઇન ઑનલાઇન ઑનલાઇન ઑનલાઇન</target></trans-unit>
+      <trans-unit id="ender.translation.yaml_key_missing" xml:space="preserve"><source>A YAML key must be nonempty text.</source><target>YAML Keyને અત્યાર સુધીમાં પ્રકાશિત કરવામાં આવે છે.</target></trans-unit>
+      <trans-unit id="ender.translation.yaml_key_invalid" xml:space="preserve"><source>A YAML translation key is invalid.</source><target>YAML translation key એકાઉન્ટ છે.</target></trans-unit>
+      <trans-unit id="ender.translation.yaml_key_duplicate" xml:space="preserve"><source>The YAML catalogue contains a duplicate translation key.</source><target>YAML કોલેજમાં એક duplicate translation key છે.</target></trans-unit>
+      <trans-unit id="ender.translation.yaml_key_collision" xml:space="preserve"><source>YAML translation keys collide after flattening.</source><target>YAML translation keys collide after flattening એન્જિનિયર</target></trans-unit>
+      <trans-unit id="ender.translation.file_unreadable" xml:space="preserve"><source>The translation file is missing or unreadable.</source><target>- Translation file is missing or unreadable (એનડીએનડીએનડીએનડીએનડીએનડીએન)</target></trans-unit>
+      <trans-unit id="ender.translation.read_failed" xml:space="preserve"><source>The translation file could not be read.</source><target>translation file નક્કી કરવામાં આવે છે.</target></trans-unit>
+      <trans-unit id="ender.translation.format_unsupported" xml:space="preserve"><source>This translation format is unsupported.</source><target>Translation format આ પ્રકારની પ્રક્રિયાને પ્રદર્શન કરવા માટે પ્રદર્શન કરે છે.</target></trans-unit>
+      <trans-unit id="ender.translation.json_invalid" xml:space="preserve"><source>The JSON translation catalogue is invalid.</source><target>JSON translation catalogue એકાઉન્ટ છે.</target></trans-unit>
+      <trans-unit id="ender.translation.json_root_invalid" xml:space="preserve"><source>A JSON object of translations is required.</source><target>JSON પ્રક્રિયાઓ માટે JSON પ્રક્રિયાઓનો ઉપયોગ કરવામાં આવે છે.</target></trans-unit>
+      <trans-unit id="ender.translation.xml_root_invalid" xml:space="preserve"><source>The XML translation catalogue has an invalid root element.</source><target>XML translation catalogue એક invalid root element છે.</target></trans-unit>
+      <trans-unit id="ender.translation.xml_key_missing" xml:space="preserve"><source>An XML translation key is missing.</source><target>XML Translation Key એ પણ છે કે, XML Translation Key એ પણ છે.</target></trans-unit>
+      <trans-unit id="ender.translation.xml_key_duplicate" xml:space="preserve"><source>The XML catalogue contains a duplicate translation key.</source><target>XML કોલેજમાં કૉલેજનો ઉપયોગ કરવા માટે, આ કોલેજમાં કૉલેજનો ઉપયોગ થાય છે.</target></trans-unit>
+      <trans-unit id="ender.translation.xml_nested_entry" xml:space="preserve"><source>Nested XML translation entries are unsupported.</source><target>NESTED XML translation entries એફઆઈઆઈએઆઈએઆઈએઆઈએઆઈએઆઈએઆઈએઆઈએઆઈએઆઈએઆઈએઆઈએઆઈએઆઈએઆઈએઆઈએઆઈએઆઈએઆઈએઆઈએઆઈએઆઈએઆઈએઆઈએઆઈએઆઈએઆઈએઆઈએઆઈએઆઈએઆઈએઆઈએઆઈએઆઈએઆઈએઆઈએઆઈએઆઈએઆ</target></trans-unit>
+      <trans-unit id="ender.translation.xliff_root_invalid" xml:space="preserve"><source>An XLIFF document is required.</source><target>XLIFF નોટબંધીનો ઉપયોગ કરવામાં આવે છે.</target></trans-unit>
+      <trans-unit id="ender.translation.xliff_read_failed" xml:space="preserve"><source>The XLIFF units could not be read.</source><target>XLIFF એકાઉન્ટો કૉંગ્રેસને કૉંગ્રેસને કૉંગ્રેસને કૉંગ્રેસને કૉંગ્રેસને કૉંગ્રેસને કૉંગ્રેસને કૉંગ્રેસને કૉંગ્રેસને કૉંગ્રેસને કૉંગ્રેસને કૉંગ્રેસને કૉંગ્રેસને કૉંગ્રેસને કૉંગ્રેસને કૉંગ્રેસને કૉ.</target></trans-unit>
+      <trans-unit id="ender.translation.xliff_unit_invalid" xml:space="preserve"><source>An XLIFF unit is invalid.</source><target>XLIFF એકાઉન્ટ સામાન્ય છે.</target></trans-unit>
+      <trans-unit id="ender.translation.xliff_key_duplicate" xml:space="preserve"><source>The XLIFF catalogue contains a duplicate key.</source><target>XLIFF કોલેજમાં એક duplicate key છે.</target></trans-unit>
+      <trans-unit id="ender.translation.xml_extension_missing" xml:space="preserve"><source>XML and XLIFF require the PHP DOM extension.</source><target>XML અને XLIFF માટે PHP DOM extensionનો ઉપયોગ કરવામાં આવે છે.</target></trans-unit>
+      <trans-unit id="ender.translation.xml_parse_failed" xml:space="preserve"><source>The XML translation catalogue is invalid or unsafe.</source><target>XML translation catalogue નક્કી કરવામાં આવે છે અને તે નક્કી કરવામાં આવે છે.</target></trans-unit>
+    </body>
+  </file>
+</xliff>

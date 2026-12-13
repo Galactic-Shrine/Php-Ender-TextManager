@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<translations>
+  <text key="ender.translation.parameters_invalid">Terjimäniň bir parametri nädogry.</text>
+  <text key="ender.translation.icu_invalid">ICU terjimesi nädogry.</text>
+  <text key="ender.translation.filename_invalid">Terjime katalogynyň ady nädogry.</text>
+  <text key="ender.translation.value_invalid">Terjime bahasy tekst bolmaly.</text>
+  <text key="ender.translation.directory_unreadable">Terjime bukjasy ýok ýa-da ony okap bolmaýar.</text>
+  <text key="ender.translation.catalogue_format_unsupported">Bu katalog formaty goldanylmaýar.</text>
+  <text key="ender.translation.catalogue_missing">Degişli terjime katalogy tapylmady.</text>
+  <text key="ender.translation.locale_invalid">Diliň kody nädogry.</text>
+  <text key="ender.translation.key_invalid">Terjime açarlarynyň biri nädogry.</text>
+  <text key="ender.translation.domain_invalid">Terjime domeni nädogry.</text>
+</translations>

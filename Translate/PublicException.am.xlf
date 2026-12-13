@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="am" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.translation.parameters_invalid" xml:space="preserve"><source>A translation parameter is invalid.</source><target>አንድ ምናባዊ ምናባዊ ምናባዊ ምናባዊ ምናባዊ ምናባዊ ምናባዊ ምናባዊ.</target></trans-unit>
+      <trans-unit id="ender.translation.icu_extension_missing" xml:space="preserve"><source>Formatting ICU translations requires the PHP Intl extension.</source><target>የ ICU መተግበሪያዎች በ PHP Intl መተግበሪያ ይፈልጋሉ.</target></trans-unit>
+      <trans-unit id="ender.translation.icu_invalid" xml:space="preserve"><source>The ICU translation is invalid.</source><target>የ ICU መተግበሪያ አግኝቷል.</target></trans-unit>
+      <trans-unit id="ender.translation.filename_invalid" xml:space="preserve"><source>The translation catalogue name is invalid.</source><target>የሙዚቃ ኮርማል የሙዚቃ ኮርማል የሙዚቃ ኮርማል የሙዚቃ ኮርማል የሙዚቃ ኮርማል ፡፡</target></trans-unit>
+      <trans-unit id="ender.translation.value_invalid" xml:space="preserve"><source>A translation value must be text.</source><target>የሙከራ መጠን የሙከራ መጠን የሙከራ መጠን ነው.</target></trans-unit>
+      <trans-unit id="ender.translation.directory_unreadable" xml:space="preserve"><source>The translation directory is missing or unreadable.</source><target>የንግድ መለያ አግኝቷል ወይም አግኝቷል.</target></trans-unit>
+      <trans-unit id="ender.translation.catalogue_format_unsupported" xml:space="preserve"><source>This catalogue format is unsupported.</source><target>ይህ የኮርኮር ቅርጽ የተጠበቀ አይደለም.</target></trans-unit>
+      <trans-unit id="ender.translation.directory_scan_failed" xml:space="preserve"><source>The translation directory could not be scanned.</source><target>የሙዚቃ መጋቢት መጋቢት ሊሆን ይችላል አይደለም.</target></trans-unit>
+      <trans-unit id="ender.translation.catalogue_missing" xml:space="preserve"><source>No matching translation catalogue was found.</source><target>ምንም ተስማሚ ተስማሚ መተግበሪያ ካርታዎች ይመልከቱ.</target></trans-unit>
+      <trans-unit id="ender.translation.locale_invalid" xml:space="preserve"><source>The language code is invalid.</source><target>የንግድ ኮድ አግኝቷል.</target></trans-unit>
+      <trans-unit id="ender.translation.key_invalid" xml:space="preserve"><source>A translation key is invalid.</source><target>አንድ መተግበሪያ አግኝቷል አግኝቷል.</target></trans-unit>
+      <trans-unit id="ender.translation.domain_invalid" xml:space="preserve"><source>The translation domain is invalid.</source><target>የቴክኒካዊ የቴክኒካዊ የቴክኒካዊ የቴክኒካዊ የቴክኒካዊ የቴክኒካዊ የቴክኒካዊ የቴክኒካዊ የቴክኒካዊ የቴክኒካዊ</target></trans-unit>
+      <trans-unit id="ender.translation.yaml_extension_missing" xml:space="preserve"><source>YAML translation catalogues require the PHP YAML extension.</source><target>የ YAML መተግበሪያ каталогዎች የ PHP YAML መተግበሪያ ያስፈልጋል.</target></trans-unit>
+      <trans-unit id="ender.translation.yaml_setting_unsafe" xml:space="preserve"><source>A PHP YAML decoder setting is unsafe.</source><target>የ PHP YAML decoder ንድፍ ማረጋገጫ ማረጋገጫ ማረጋገጫ ማረጋገጫ ማረጋገጫ ማረጋገጫ ማረጋገጫ.</target></trans-unit>
+      <trans-unit id="ender.translation.yaml_document_invalid" xml:space="preserve"><source>The YAML document has an unsupported encoding or size.</source><target>የ YAML ቪዲዮ አንድ የካይዲንግ ወይም መጠን የተጠበቀ ነው.</target></trans-unit>
+      <trans-unit id="ender.translation.yaml_custom_tags" xml:space="preserve"><source>Custom YAML tag directives are forbidden.</source><target>የ Custom YAML ቲክ መተግበሪያዎች የተጠበቀ ነው.</target></trans-unit>
+      <trans-unit id="ender.translation.yaml_not_string" xml:space="preserve"><source>A YAML value must be text.</source><target>የ YAML ንድፍ ሊሆን ይችላል.</target></trans-unit>
+      <trans-unit id="ender.translation.yaml_string_limit" xml:space="preserve"><source>The YAML catalogue contains too many strings.</source><target>የ YAML ካርቦችን በጣም ብዙ ቀጣይ ያካትታል.</target></trans-unit>
+      <trans-unit id="ender.translation.yaml_mapping_expected" xml:space="preserve"><source>A YAML translation mapping is required.</source><target>የ YAML መተግበሪያ መተግበሪያ መተግበሪያ መተግበሪያ ይፈልጋሉ.</target></trans-unit>
+      <trans-unit id="ender.translation.yaml_entry_limit" xml:space="preserve"><source>The YAML catalogue contains too many entries.</source><target>የ YAML ካርቦችን በጣም ብዙ መለያዎች ያካትታል.</target></trans-unit>
+      <trans-unit id="ender.translation.yaml_merge_forbidden" xml:space="preserve"><source>YAML merges are forbidden in translation catalogues.</source><target>የ YAML መሳሪያዎች በ翻译 መሳሪያዎች ውስጥ የተጠበቀ ነው.</target></trans-unit>
+      <trans-unit id="ender.translation.yaml_alias_forbidden" xml:space="preserve"><source>YAML aliases are forbidden in translation catalogues.</source><target>የ YAML መያዣዎች በ翻译 መያዣዎች ውስጥ የተጠበቀ ነው.</target></trans-unit>
+      <trans-unit id="ender.translation.yaml_parse_failed" xml:space="preserve"><source>The YAML translation catalogue is invalid.</source><target>የ YAML መተግበሪያ ኮክቶል አግኝቷል.</target></trans-unit>
+      <trans-unit id="ender.translation.yaml_single_mapping" xml:space="preserve"><source>The catalogue must contain a single YAML mapping.</source><target>አንድ YAML ካርቦችን ያካትታል.</target></trans-unit>
+      <trans-unit id="ender.translation.yaml_depth_limit" xml:space="preserve"><source>The YAML catalogue exceeds {limit} levels.</source><target>የ YAML ካርተር {limit} ደረጃዎች በላይ ነው.</target></trans-unit>
+      <trans-unit id="ender.translation.yaml_key_missing" xml:space="preserve"><source>A YAML key must be nonempty text.</source><target>የ YAML ኬብል የክፍያ የክፍያ የክፍያ የክፍያ የክፍያ የክፍያ የክፍያ</target></trans-unit>
+      <trans-unit id="ender.translation.yaml_key_invalid" xml:space="preserve"><source>A YAML translation key is invalid.</source><target>የ YAML መተግበሪያ አግኝቷል.</target></trans-unit>
+      <trans-unit id="ender.translation.yaml_key_duplicate" xml:space="preserve"><source>The YAML catalogue contains a duplicate translation key.</source><target>የ YAML ካርቦን አንድ የሙከራ መለያ ያካትታል.</target></trans-unit>
+      <trans-unit id="ender.translation.yaml_value_invalid" xml:space="preserve"><source>A YAML translation must be text or a mapping of strings.</source><target>የ YAML ልምድ የክፍያ ወይም የክፍያ የክፍያ ወይም የክፍያ የክፍያ ነው.</target></trans-unit>
+      <trans-unit id="ender.translation.yaml_key_collision" xml:space="preserve"><source>YAML translation keys collide after flattening.</source><target>YAML የንግድ ደንበኞች በሽያጭ በኋላ ተስማሚ ነው.</target></trans-unit>
+      <trans-unit id="ender.translation.file_unreadable" xml:space="preserve"><source>The translation file is missing or unreadable.</source><target>የክፍያ የክፍያ የክፍያ የክፍያ የክፍያ የክፍያ የክፍያ የክፍያ የክፍያ የክፍያ የክፍያ የክፍያ</target></trans-unit>
+      <trans-unit id="ender.translation.read_failed" xml:space="preserve"><source>The translation file could not be read.</source><target>የሙዚቃ ፋብሪካ ሊሆን ይችላል አይደለም.</target></trans-unit>
+      <trans-unit id="ender.translation.format_unsupported" xml:space="preserve"><source>This translation format is unsupported.</source><target>ይህ ስሪት ስሪት ማረጋገጫ አይችልም.</target></trans-unit>
+      <trans-unit id="ender.translation.entries_invalid" xml:space="preserve"><source>Translation entries must map text keys to text.</source><target>መተግበሪያ መተግበሪያዎች በክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክ</target></trans-unit>
+      <trans-unit id="ender.translation.json_invalid" xml:space="preserve"><source>The JSON translation catalogue is invalid.</source><target>የ JSON መተግበሪያ ኮክቶል አግኝቷል.</target></trans-unit>
+      <trans-unit id="ender.translation.json_root_invalid" xml:space="preserve"><source>A JSON object of translations is required.</source><target>የ JSON መተግበሪያዎች የ JSON መተግበሪያዎች የ JSON መተግበሪያዎች የ JSON መተግበሪያዎች የ JSON መተግበሪያዎች የ JSON መተግበሪያዎች የ JSON መተግበሪያዎች የ JSON መተግበሪያዎች የ JSON መተግበሪያዎች የ JSON መተግበሪያዎች የ JSON መተግበሪያዎች</target></trans-unit>
+      <trans-unit id="ender.translation.xml_root_invalid" xml:space="preserve"><source>The XML translation catalogue has an invalid root element.</source><target>የ XML መተግበሪያ ካርታል አንድ የፈጠራ ሮን ኬልል ያካትታል.</target></trans-unit>
+      <trans-unit id="ender.translation.xml_key_missing" xml:space="preserve"><source>An XML translation key is missing.</source><target>የ XML መተግበሪያ አግኝቷል.</target></trans-unit>
+      <trans-unit id="ender.translation.xml_key_duplicate" xml:space="preserve"><source>The XML catalogue contains a duplicate translation key.</source><target>የ XML ካርቦን አንድ ጓደኛ ጓደኛ ጓደኛ ጓደኛ ጓደኛ ጓደኛ ጓደኛ ጓደኛ ጓደኛ ጓደኛ</target></trans-unit>
+      <trans-unit id="ender.translation.xml_nested_entry" xml:space="preserve"><source>Nested XML translation entries are unsupported.</source><target>የ XML መተግበሪያ መተግበሪያ መተግበሪያ መተግበሪያ መተግበሪያ መተግበሪያ መተግበሪያ መተግበሪያ መተግበሪያ መተግበሪያ መተግበሪያ</target></trans-unit>
+      <trans-unit id="ender.translation.xliff_root_invalid" xml:space="preserve"><source>An XLIFF document is required.</source><target>የ XLIFF ቪዲዮ ያስፈልጋል.</target></trans-unit>
+      <trans-unit id="ender.translation.xliff_read_failed" xml:space="preserve"><source>The XLIFF units could not be read.</source><target>XLIFF መሳሪያዎች ሊሆን ይችላል አይደለም.</target></trans-unit>
+      <trans-unit id="ender.translation.xliff_unit_invalid" xml:space="preserve"><source>An XLIFF unit is invalid.</source><target>የ XLIFF መሣሪያ አግኝቷል.</target></trans-unit>
+      <trans-unit id="ender.translation.xliff_key_duplicate" xml:space="preserve"><source>The XLIFF catalogue contains a duplicate key.</source><target>የ XLIFF ካርቦን አንድ Duplicate ኬብል ያካትታል.</target></trans-unit>
+      <trans-unit id="ender.translation.xml_extension_missing" xml:space="preserve"><source>XML and XLIFF require the PHP DOM extension.</source><target>XML እና XLIFF የ PHP DOM ልማት ያስፈልጋል.</target></trans-unit>
+      <trans-unit id="ender.translation.xml_parse_failed" xml:space="preserve"><source>The XML translation catalogue is invalid or unsafe.</source><target>የ XML መተግበሪያ ካርታዎች አግኝቷል ወይም አግኝቷል.</target></trans-unit>
+    </body>
+  </file>
+</xliff>

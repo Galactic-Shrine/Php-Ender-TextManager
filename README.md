@@ -9,17 +9,24 @@ $texts->addText('en', 'User.Greeting', 'Hello {name}!');
 echo $texts->getText('User.Greeting', 'en', null, ['name' => 'James']);
 ```
 
-Files live in `PROJECT/TextManager/` with either `en.json` or
-`checkout.en.json` naming. The `checkout` prefix is a *domain*. Different
+Packages ship files in `PROJECT/Translate/` with names such as
+`Checkout.en.json`. Ender package catalogues use PascalCase for this *domain* prefix. Different
 domains do not collide. `loadFiles($projectDirectory, $domain = '',
 $fileType = 'json')` accepts one extension or `all` for JSON, XML, XLIFF and YAML.
-`loadDirectory($directory)` discovers all supported formats in an explicit directory.
+`loadFiles()` still prefers the legacy `PROJECT/TextManager/` directory when
+present. Its `Translate/` import keeps the established runtime domains for
+`Message`, `Exception`, `Console`, `News` and `LocaleName`.
+`loadDirectory($directory)` discovers all supported formats in an explicit
+directory, keeps the exact domain spelling, and supports optional
+`domainAliases` for compatibility.
 `loadFile($filePath, $languageOverride = null, $domainOverride = null)` loads a
 single file. A missing translation falls back to the configured default language
 in the same domain. `getText()` returns `Text not found` when both fail.
 `Translate()` returns the requested key in that case.
 
-Language codes use two ASCII lowercase letters. Each key segment starts with
+Language tags such as `en`, `ar-DZ`, `zh-Hans` and `zh-Hant` can include a
+script, region and variants. Legacy underscore separators are normalized.
+Each key segment starts with
 an ASCII letter and can then contain ASCII letters, digits and underscores.
 Dots separate segments, for example `User.Greeting`.
 

@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file source-language="en" target-language="tk" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.translation.parameters_invalid">
+        <source>ender.translation.parameters_invalid</source>
+        <target>Terjimäniň bir parametri nädogry.</target>
+      </trans-unit>
+      <trans-unit id="ender.translation.icu_invalid">
+        <source>ender.translation.icu_invalid</source>
+        <target>ICU terjimesi nädogry.</target>
+      </trans-unit>
+      <trans-unit id="ender.translation.filename_invalid">
+        <source>ender.translation.filename_invalid</source>
+        <target>Terjime katalogynyň ady nädogry.</target>
+      </trans-unit>
+      <trans-unit id="ender.translation.value_invalid">
+        <source>ender.translation.value_invalid</source>
+        <target>Terjime bahasy tekst bolmaly.</target>
+      </trans-unit>
+      <trans-unit id="ender.translation.directory_unreadable">
+        <source>ender.translation.directory_unreadable</source>
+        <target>Terjime bukjasy ýok ýa-da ony okap bolmaýar.</target>
+      </trans-unit>
+      <trans-unit id="ender.translation.catalogue_format_unsupported">
+        <source>ender.translation.catalogue_format_unsupported</source>
+        <target>Bu katalog formaty goldanylmaýar.</target>
+      </trans-unit>
+      <trans-unit id="ender.translation.catalogue_missing">
+        <source>ender.translation.catalogue_missing</source>
+        <target>Degişli terjime katalogy tapylmady.</target>
+      </trans-unit>
+      <trans-unit id="ender.translation.locale_invalid">
+        <source>ender.translation.locale_invalid</source>
+        <target>Diliň kody nädogry.</target>
+      </trans-unit>
+      <trans-unit id="ender.translation.key_invalid">
+        <source>ender.translation.key_invalid</source>
+        <target>Terjime açarlarynyň biri nädogry.</target>
+      </trans-unit>
+      <trans-unit id="ender.translation.domain_invalid">
+        <source>ender.translation.domain_invalid</source>
+        <target>Terjime domeni nädogry.</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

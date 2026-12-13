@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="xh" datatype="plaintext" original="Message">
+    <body>
+      <trans-unit id="Welcome" xml:space="preserve"><source>Welcome to Ender!</source><target>Ukubonisa kwi-Ender!</target></trans-unit>
+      <trans-unit id="User.Greeting" xml:space="preserve"><source>Hello {name}!</source><target>Yintoni {name}!</target></trans-unit>
+    </body>
+  </file>
+</xliff>

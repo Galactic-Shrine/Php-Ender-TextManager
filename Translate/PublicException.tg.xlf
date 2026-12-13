@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file source-language="en" target-language="tg" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.translation.parameters_invalid">
+        <source>ender.translation.parameters_invalid</source>
+        <target>Яке аз параметрҳои тарҷума нодуруст аст.</target>
+      </trans-unit>
+      <trans-unit id="ender.translation.icu_invalid">
+        <source>ender.translation.icu_invalid</source>
+        <target>Тарҷумаи ICU нодуруст аст.</target>
+      </trans-unit>
+      <trans-unit id="ender.translation.filename_invalid">
+        <source>ender.translation.filename_invalid</source>
+        <target>Номи феҳристи тарҷума нодуруст аст.</target>
+      </trans-unit>
+      <trans-unit id="ender.translation.value_invalid">
+        <source>ender.translation.value_invalid</source>
+        <target>Қимати тарҷума бояд матн бошад.</target>
+      </trans-unit>
+      <trans-unit id="ender.translation.directory_unreadable">
+        <source>ender.translation.directory_unreadable</source>
+        <target>Ҷузвдони тарҷума мавҷуд нест ё хондани он имкон надорад.</target>
+      </trans-unit>
+      <trans-unit id="ender.translation.catalogue_format_unsupported">
+        <source>ender.translation.catalogue_format_unsupported</source>
+        <target>Ин формати феҳрист дастгирӣ намешавад.</target>
+      </trans-unit>
+      <trans-unit id="ender.translation.catalogue_missing">
+        <source>ender.translation.catalogue_missing</source>
+        <target>Феҳристи мувофиқи тарҷума ёфт нашуд.</target>
+      </trans-unit>
+      <trans-unit id="ender.translation.locale_invalid">
+        <source>ender.translation.locale_invalid</source>
+        <target>Рамзи забон нодуруст аст.</target>
+      </trans-unit>
+      <trans-unit id="ender.translation.key_invalid">
+        <source>ender.translation.key_invalid</source>
+        <target>Яке аз калидҳои тарҷума нодуруст аст.</target>
+      </trans-unit>
+      <trans-unit id="ender.translation.domain_invalid">
+        <source>ender.translation.domain_invalid</source>
+        <target>Домени тарҷума нодуруст аст.</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

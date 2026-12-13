@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="ne" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.translation.parameters_invalid" xml:space="preserve"><source>A translation parameter is invalid.</source><target>अनुवाद र अनुवाद अनिवार्य छ ।</target></trans-unit>
+      <trans-unit id="ender.translation.icu_extension_missing" xml:space="preserve"><source>Formatting ICU translations requires the PHP Intl extension.</source><target>एसीयू अनुवादको प्रारूपमा PHP Intl एक्सटेंशन आवश्यक छ।</target></trans-unit>
+      <trans-unit id="ender.translation.icu_invalid" xml:space="preserve"><source>The ICU translation is invalid.</source><target>यो अनुवाद अयोग्य छ ।</target></trans-unit>
+      <trans-unit id="ender.translation.filename_invalid" xml:space="preserve"><source>The translation catalogue name is invalid.</source><target>अनुवादको नाम अयोग्य छ ।</target></trans-unit>
+      <trans-unit id="ender.translation.value_invalid" xml:space="preserve"><source>A translation value must be text.</source><target>एक अनुवाद मूल्यको पाठ हो ।</target></trans-unit>
+      <trans-unit id="ender.translation.directory_unreadable" xml:space="preserve"><source>The translation directory is missing or unreadable.</source><target>अनुवादको निर्देशिका अनुपस्थिति र अप्रत्याशित छ ।</target></trans-unit>
+      <trans-unit id="ender.translation.catalogue_format_unsupported" xml:space="preserve"><source>This catalogue format is unsupported.</source><target>यो सूचीको प्रारूप समर्थित न हो ।</target></trans-unit>
+      <trans-unit id="ender.translation.directory_scan_failed" xml:space="preserve"><source>The translation directory could not be scanned.</source><target>अनुवादको निर्देशिका को स्कैनिंग हुन सकेको छैन ।</target></trans-unit>
+      <trans-unit id="ender.translation.catalogue_missing" xml:space="preserve"><source>No matching translation catalogue was found.</source><target>अनुवाद र अनुवादको अनुवाद नै खोजिएको छ ।</target></trans-unit>
+      <trans-unit id="ender.translation.locale_invalid" xml:space="preserve"><source>The language code is invalid.</source><target>भाषाको कोड अयोग्य छ ।</target></trans-unit>
+      <trans-unit id="ender.translation.key_invalid" xml:space="preserve"><source>A translation key is invalid.</source><target>एक अनुवाद कुंजी अयोग्य हो ।</target></trans-unit>
+      <trans-unit id="ender.translation.domain_invalid" xml:space="preserve"><source>The translation domain is invalid.</source><target>अनुवादको डोमेन अयोग्य छ ।</target></trans-unit>
+      <trans-unit id="ender.translation.yaml_extension_missing" xml:space="preserve"><source>YAML translation catalogues require the PHP YAML extension.</source><target>YAML अनुवादको कोटालुको PHP YAML विस्तारको आवश्यकता छ।</target></trans-unit>
+      <trans-unit id="ender.translation.yaml_setting_unsafe" xml:space="preserve"><source>A PHP YAML decoder setting is unsafe.</source><target>एक PHP YAML decoder सेटअप असुरक्षित छ।</target></trans-unit>
+      <trans-unit id="ender.translation.yaml_document_invalid" xml:space="preserve"><source>The YAML document has an unsupported encoding or size.</source><target>यो सिस्टममा एक पारदर्शी एलईडी डिस्प्ले हुनेछ, जसमा इन बिल्ट क्यामेरा लगाइएको हुन्छ ।</target></trans-unit>
+      <trans-unit id="ender.translation.yaml_custom_tags" xml:space="preserve"><source>Custom YAML tag directives are forbidden.</source><target>कस्टम YAML टैग निर्देशिकाहरू निषिद्ध छ ।</target></trans-unit>
+      <trans-unit id="ender.translation.yaml_not_string" xml:space="preserve"><source>A YAML value must be text.</source><target>YAML मूल्यको पाठ हो ।</target></trans-unit>
+      <trans-unit id="ender.translation.yaml_string_limit" xml:space="preserve"><source>The YAML catalogue contains too many strings.</source><target>यसमा YAML को कोटालोमा बहुत सारे तार छन् ।</target></trans-unit>
+      <trans-unit id="ender.translation.yaml_mapping_expected" xml:space="preserve"><source>A YAML translation mapping is required.</source><target>YAML अनुवाद मैपिंगको आवश्यकता छ।</target></trans-unit>
+      <trans-unit id="ender.translation.yaml_entry_limit" xml:space="preserve"><source>The YAML catalogue contains too many entries.</source><target>यो सूचीमा धेरै संख्यामा आयो ।</target></trans-unit>
+      <trans-unit id="ender.translation.yaml_merge_forbidden" xml:space="preserve"><source>YAML merges are forbidden in translation catalogues.</source><target>YAML मिश्रण अनुवादको कोटालुमा निषिद्ध छ ।</target></trans-unit>
+      <trans-unit id="ender.translation.yaml_alias_forbidden" xml:space="preserve"><source>YAML aliases are forbidden in translation catalogues.</source><target>YAML Aliases को अनुवादको कोटालुहरूमा प्रतिबंधित छ।</target></trans-unit>
+      <trans-unit id="ender.translation.yaml_parse_failed" xml:space="preserve"><source>The YAML translation catalogue is invalid.</source><target>YAML अनुवादको कागजात अयोग्य छ ।</target></trans-unit>
+      <trans-unit id="ender.translation.yaml_single_mapping" xml:space="preserve"><source>The catalogue must contain a single YAML mapping.</source><target>यो सूचीमा एकल YAML मैपिंग हो ।</target></trans-unit>
+      <trans-unit id="ender.translation.yaml_depth_limit" xml:space="preserve"><source>The YAML catalogue exceeds {limit} levels.</source><target>YAML कटालोमा {limit} स्तर पार गर्छ ।</target></trans-unit>
+      <trans-unit id="ender.translation.yaml_key_missing" xml:space="preserve"><source>A YAML key must be nonempty text.</source><target>यो कुराको अनौपचारिक पाठ हो ।</target></trans-unit>
+      <trans-unit id="ender.translation.yaml_key_invalid" xml:space="preserve"><source>A YAML translation key is invalid.</source><target>एक YAML अनुवाद कुंजी अयोग्य हो ।</target></trans-unit>
+      <trans-unit id="ender.translation.yaml_key_duplicate" xml:space="preserve"><source>The YAML catalogue contains a duplicate translation key.</source><target>YAML कटालोमा एक डुप्लिकेट अनुवाद कुंजी शामिल हो ।</target></trans-unit>
+      <trans-unit id="ender.translation.yaml_value_invalid" xml:space="preserve"><source>A YAML translation must be text or a mapping of strings.</source><target>&#x27;गोबी&#x27; एक मङ्गोलियन शब्द हो, जसको अर्थ पनि नभएको क्षेत्र हो।</target></trans-unit>
+      <trans-unit id="ender.translation.yaml_key_collision" xml:space="preserve"><source>YAML translation keys collide after flattening.</source><target>YAML अनुवाद कुंजी फ्लेटिङको बाद टकराउनुपर्छ ।</target></trans-unit>
+      <trans-unit id="ender.translation.file_unreadable" xml:space="preserve"><source>The translation file is missing or unreadable.</source><target>अनुवादको फाइल अप्रत्याशित र अप्रत्याशित हो ।</target></trans-unit>
+      <trans-unit id="ender.translation.read_failed" xml:space="preserve"><source>The translation file could not be read.</source><target>अनुवादको फाइल पढ्न सकेन ।</target></trans-unit>
+      <trans-unit id="ender.translation.format_unsupported" xml:space="preserve"><source>This translation format is unsupported.</source><target>यो अनुवादको प्रारूप समर्थित न हो ।</target></trans-unit>
+      <trans-unit id="ender.translation.entries_invalid" xml:space="preserve"><source>Translation entries must map text keys to text.</source><target>अनुवादको लेखहरू पाठको पाठको कुंजी मानचित्र गर्न सक्छन् ।</target></trans-unit>
+      <trans-unit id="ender.translation.json_invalid" xml:space="preserve"><source>The JSON translation catalogue is invalid.</source><target>जेएसओन अनुवादको कोटालियम अयोग्य छ ।</target></trans-unit>
+      <trans-unit id="ender.translation.json_root_invalid" xml:space="preserve"><source>A JSON object of translations is required.</source><target>एक JSON अनुवादको उद्देश्य आवश्यक छ।</target></trans-unit>
+      <trans-unit id="ender.translation.xml_root_invalid" xml:space="preserve"><source>The XML translation catalogue has an invalid root element.</source><target>XML अनुवादको कोटालु एक अयोग्य रूट तत्व छ ।</target></trans-unit>
+      <trans-unit id="ender.translation.xml_key_missing" xml:space="preserve"><source>An XML translation key is missing.</source><target>एक XML अनुवाद कुंजी छ ।</target></trans-unit>
+      <trans-unit id="ender.translation.xml_key_duplicate" xml:space="preserve"><source>The XML catalogue contains a duplicate translation key.</source><target>XML को कोटालुको एक डुप्लिकेट अनुवाद कुंजी छ ।</target></trans-unit>
+      <trans-unit id="ender.translation.xml_nested_entry" xml:space="preserve"><source>Nested XML translation entries are unsupported.</source><target>नर्सेड XML अनुवादको आउटपुट समर्थन हुन नसक्ने छ ।</target></trans-unit>
+      <trans-unit id="ender.translation.xliff_root_invalid" xml:space="preserve"><source>An XLIFF document is required.</source><target>एक एलसीएफएफ दस्तावेज आवश्यक छ ।</target></trans-unit>
+      <trans-unit id="ender.translation.xliff_read_failed" xml:space="preserve"><source>The XLIFF units could not be read.</source><target>एजेन्सीको लिङ्ग नै पढ्न सकिएको छ ।</target></trans-unit>
+      <trans-unit id="ender.translation.xliff_unit_invalid" xml:space="preserve"><source>An XLIFF unit is invalid.</source><target>एक XLIFF इकाई अयोग्य हो ।</target></trans-unit>
+      <trans-unit id="ender.translation.xliff_key_duplicate" xml:space="preserve"><source>The XLIFF catalogue contains a duplicate key.</source><target>एजेन्सीमा एक डुप्लिकेट कुंजी लिनुपर्छ ।</target></trans-unit>
+      <trans-unit id="ender.translation.xml_extension_missing" xml:space="preserve"><source>XML and XLIFF require the PHP DOM extension.</source><target>XML र XLIFF को PHP DOM एक्सटेंशन आवश्यक छ।</target></trans-unit>
+      <trans-unit id="ender.translation.xml_parse_failed" xml:space="preserve"><source>The XML translation catalogue is invalid or unsafe.</source><target>एजेन्सी वा एजेन्सी वा एजेन्सी वा एजेन्सी वा एजेन्सी वा एजेन्सी वा एजेन्सी वा एजेन्सी वा एजेन्सी वा एजेन्सी वा एजेन्सी वा एजेन्सी वा एजेन्सी वा एजेन्सी वा एजेन्सी वा एजेन्सी वा एजेन्सी वा एजेन्सी वा एजेन्सी वा एजेन्सी वा एजेन्सी वा एजेन्सी वा एजेन्सी वा एजेन्सी वा एजेन्सी वा एजे</target></trans-unit>
+    </body>
+  </file>
+</xliff>

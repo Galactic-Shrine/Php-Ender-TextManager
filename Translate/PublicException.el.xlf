@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="el" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.translation.parameters_invalid" xml:space="preserve"><source>A translation parameter is invalid.</source><target>Μια παράμετρος μετάφρασης είναι άκυρη.</target></trans-unit>
+      <trans-unit id="ender.translation.icu_extension_missing" xml:space="preserve"><source>Formatting ICU translations requires the PHP Intl extension.</source><target>Η διαμόρφωση μεταφράσεων της ΜΕΘ απαιτεί την επέκταση PHP Intl.</target></trans-unit>
+      <trans-unit id="ender.translation.icu_invalid" xml:space="preserve"><source>The ICU translation is invalid.</source><target>Η μετάφραση της ΜΕΘ δεν είναι έγκυρη.</target></trans-unit>
+      <trans-unit id="ender.translation.filename_invalid" xml:space="preserve"><source>The translation catalogue name is invalid.</source><target>Το όνομα του μεταφρασμένου καταλόγου είναι άκυρο.</target></trans-unit>
+      <trans-unit id="ender.translation.value_invalid" xml:space="preserve"><source>A translation value must be text.</source><target>Μια μεταφραστική αξία πρέπει να είναι κείμενο.</target></trans-unit>
+      <trans-unit id="ender.translation.directory_unreadable" xml:space="preserve"><source>The translation directory is missing or unreadable.</source><target>Ο κατάλογος μεταφράσεων λείπει ή δεν μπορεί να διαβαστεί.</target></trans-unit>
+      <trans-unit id="ender.translation.catalogue_format_unsupported" xml:space="preserve"><source>This catalogue format is unsupported.</source><target>Αυτή η μορφή καταλόγου δεν υποστηρίζεται.</target></trans-unit>
+      <trans-unit id="ender.translation.directory_scan_failed" xml:space="preserve"><source>The translation directory could not be scanned.</source><target>Ο κατάλογος μεταφράσεων δεν μπόρεσε να σαρωθεί.</target></trans-unit>
+      <trans-unit id="ender.translation.catalogue_missing" xml:space="preserve"><source>No matching translation catalogue was found.</source><target>Δεν βρέθηκε αντίστοιχος κατάλογος μεταφράσεων.</target></trans-unit>
+      <trans-unit id="ender.translation.locale_invalid" xml:space="preserve"><source>The language code is invalid.</source><target>Ο κωδικός γλώσσας είναι άκυρος.</target></trans-unit>
+      <trans-unit id="ender.translation.key_invalid" xml:space="preserve"><source>A translation key is invalid.</source><target>Ένα κλειδί μετάφρασης είναι άκυρο.</target></trans-unit>
+      <trans-unit id="ender.translation.domain_invalid" xml:space="preserve"><source>The translation domain is invalid.</source><target>Ο τομέας μεταφράσεων δεν είναι έγκυρος.</target></trans-unit>
+      <trans-unit id="ender.translation.yaml_extension_missing" xml:space="preserve"><source>YAML translation catalogues require the PHP YAML extension.</source><target>Οι μεταφραστικοί κατάλογοι YAML απαιτούν την επέκταση PHP YAML.</target></trans-unit>
+      <trans-unit id="ender.translation.yaml_setting_unsafe" xml:space="preserve"><source>A PHP YAML decoder setting is unsafe.</source><target>Μια ρύθμιση αποκωδικοποιητή PHP YAML είναι ανασφαλής.</target></trans-unit>
+      <trans-unit id="ender.translation.yaml_document_invalid" xml:space="preserve"><source>The YAML document has an unsupported encoding or size.</source><target>Το έγγραφο YAML έχει μη υποστηριζόμενη κωδικοποίηση ή μέγεθος.</target></trans-unit>
+      <trans-unit id="ender.translation.yaml_custom_tags" xml:space="preserve"><source>Custom YAML tag directives are forbidden.</source><target>Οι προσαρμοσμένες οδηγίες για τις ετικέτες YAML απαγορεύονται.</target></trans-unit>
+      <trans-unit id="ender.translation.yaml_not_string" xml:space="preserve"><source>A YAML value must be text.</source><target>Μια τιμή YAML πρέπει να είναι το κείμενο.</target></trans-unit>
+      <trans-unit id="ender.translation.yaml_string_limit" xml:space="preserve"><source>The YAML catalogue contains too many strings.</source><target>Ο κατάλογος YAML περιέχει πάρα πολλές χορδές.</target></trans-unit>
+      <trans-unit id="ender.translation.yaml_mapping_expected" xml:space="preserve"><source>A YAML translation mapping is required.</source><target>Απαιτείται μεταφραστική χαρτογράφηση YAML.</target></trans-unit>
+      <trans-unit id="ender.translation.yaml_entry_limit" xml:space="preserve"><source>The YAML catalogue contains too many entries.</source><target>Ο κατάλογος YAML περιέχει πάρα πολλές καταχωρήσεις.</target></trans-unit>
+      <trans-unit id="ender.translation.yaml_merge_forbidden" xml:space="preserve"><source>YAML merges are forbidden in translation catalogues.</source><target>Οι συγχωνεύσεις YAML απαγορεύονται σε μεταφραστικούς καταλόγους.</target></trans-unit>
+      <trans-unit id="ender.translation.yaml_alias_forbidden" xml:space="preserve"><source>YAML aliases are forbidden in translation catalogues.</source><target>Τα ψευδώνυμα YAML απαγορεύονται σε μεταφρασμένους καταλόγους.</target></trans-unit>
+      <trans-unit id="ender.translation.yaml_parse_failed" xml:space="preserve"><source>The YAML translation catalogue is invalid.</source><target>Ο κατάλογος μεταφράσεων YAML είναι άκυρος.</target></trans-unit>
+      <trans-unit id="ender.translation.yaml_single_mapping" xml:space="preserve"><source>The catalogue must contain a single YAML mapping.</source><target>Ο κατάλογος πρέπει να περιέχει μία μόνο χαρτογράφηση YAML.</target></trans-unit>
+      <trans-unit id="ender.translation.yaml_depth_limit" xml:space="preserve"><source>The YAML catalogue exceeds {limit} levels.</source><target>Ο κατάλογος YAML ξεπερνά τα {limit} επίπεδα.</target></trans-unit>
+      <trans-unit id="ender.translation.yaml_key_missing" xml:space="preserve"><source>A YAML key must be nonempty text.</source><target>Ένα κλειδί YAML πρέπει να είναι μη κενό κείμενο.</target></trans-unit>
+      <trans-unit id="ender.translation.yaml_key_invalid" xml:space="preserve"><source>A YAML translation key is invalid.</source><target>Ένα κλειδί μετάφρασης YAML είναι άκυρο.</target></trans-unit>
+      <trans-unit id="ender.translation.yaml_key_duplicate" xml:space="preserve"><source>The YAML catalogue contains a duplicate translation key.</source><target>Ο κατάλογος YAML περιέχει ένα διπλό κλειδί μετάφρασης.</target></trans-unit>
+      <trans-unit id="ender.translation.yaml_value_invalid" xml:space="preserve"><source>A YAML translation must be text or a mapping of strings.</source><target>Μια μετάφραση YAML πρέπει να είναι κείμενο ή χαρτογράφηση συμβολοσειρών.</target></trans-unit>
+      <trans-unit id="ender.translation.yaml_key_collision" xml:space="preserve"><source>YAML translation keys collide after flattening.</source><target>Τα κλειδιά μετάφρασης YAML συγκρούονται μετά την ισοπέδωση.</target></trans-unit>
+      <trans-unit id="ender.translation.file_unreadable" xml:space="preserve"><source>The translation file is missing or unreadable.</source><target>Το αρχείο μετάφρασης λείπει ή δεν είναι αναγνώσιμο.</target></trans-unit>
+      <trans-unit id="ender.translation.read_failed" xml:space="preserve"><source>The translation file could not be read.</source><target>Το αρχείο μεταφράσεων δεν ήταν δυνατό να διαβαστεί.</target></trans-unit>
+      <trans-unit id="ender.translation.format_unsupported" xml:space="preserve"><source>This translation format is unsupported.</source><target>Αυτή η μορφή μετάφρασης δεν υποστηρίζεται.</target></trans-unit>
+      <trans-unit id="ender.translation.entries_invalid" xml:space="preserve"><source>Translation entries must map text keys to text.</source><target>Οι καταχωρήσεις μεταφράσεων πρέπει να χαρτογραφούν τα κλειδιά κειμένου στο κείμενο.</target></trans-unit>
+      <trans-unit id="ender.translation.json_invalid" xml:space="preserve"><source>The JSON translation catalogue is invalid.</source><target>Ο κατάλογος μεταφράσεων JSON είναι άκυρος.</target></trans-unit>
+      <trans-unit id="ender.translation.json_root_invalid" xml:space="preserve"><source>A JSON object of translations is required.</source><target>Απαιτείται ένα αντικείμενο μεταφράσεων JSON.</target></trans-unit>
+      <trans-unit id="ender.translation.xml_root_invalid" xml:space="preserve"><source>The XML translation catalogue has an invalid root element.</source><target>Ο κατάλογος μεταφράσεων XML έχει μη έγκυρο ριζικό στοιχείο.</target></trans-unit>
+      <trans-unit id="ender.translation.xml_key_missing" xml:space="preserve"><source>An XML translation key is missing.</source><target>Λείπει ένα πλήκτρο μετάφρασης XML.</target></trans-unit>
+      <trans-unit id="ender.translation.xml_key_duplicate" xml:space="preserve"><source>The XML catalogue contains a duplicate translation key.</source><target>Ο κατάλογος XML περιέχει ένα διπλό κλειδί μετάφρασης.</target></trans-unit>
+      <trans-unit id="ender.translation.xml_nested_entry" xml:space="preserve"><source>Nested XML translation entries are unsupported.</source><target>Φωλιασμένα XML μεταφραστικές καταχωρήσεις δεν υποστηρίζονται.</target></trans-unit>
+      <trans-unit id="ender.translation.xliff_root_invalid" xml:space="preserve"><source>An XLIFF document is required.</source><target>Απαιτείται ένα έγγραφο XLIFF.</target></trans-unit>
+      <trans-unit id="ender.translation.xliff_read_failed" xml:space="preserve"><source>The XLIFF units could not be read.</source><target>Οι μονάδες XLIFF δεν μπορούν να διαβαστούν.</target></trans-unit>
+      <trans-unit id="ender.translation.xliff_unit_invalid" xml:space="preserve"><source>An XLIFF unit is invalid.</source><target>Μια μονάδα XLIFF είναι άκυρη.</target></trans-unit>
+      <trans-unit id="ender.translation.xliff_key_duplicate" xml:space="preserve"><source>The XLIFF catalogue contains a duplicate key.</source><target>Ο κατάλογος XLIFF περιέχει ένα διπλό κλειδί.</target></trans-unit>
+      <trans-unit id="ender.translation.xml_extension_missing" xml:space="preserve"><source>XML and XLIFF require the PHP DOM extension.</source><target>XML και XLIFF απαιτούν την επέκταση PHP DOM.</target></trans-unit>
+      <trans-unit id="ender.translation.xml_parse_failed" xml:space="preserve"><source>The XML translation catalogue is invalid or unsafe.</source><target>Ο κατάλογος μεταφράσεων XML είναι άκυρος ή μη ασφαλής.</target></trans-unit>
+    </body>
+  </file>
+</xliff>

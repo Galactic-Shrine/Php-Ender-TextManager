@@ -21,12 +21,12 @@ final class TranslationFileLoader
     public function read(string $file): array
     {
         if (!is_file($file) || !is_readable($file)) {
-            throw new TextManagerException(sprintf('Translation file not found or not readable: %s', $file));
+            throw TextManagerException::ForPublicMessage('ender.translation.file_unreadable', 'The translation file is missing or unreadable.', sprintf('Translation file not found or not readable: %s', $file));
         }
 
         $content = @file_get_contents($file);
         if ($content === false) {
-            throw new TextManagerException(sprintf('Unable to read translation file: %s', $file));
+            throw TextManagerException::ForPublicMessage('ender.translation.read_failed', 'The translation file could not be read.', sprintf('Unable to read translation file: %s', $file));
         }
 
         $digest = hash('sha256', $content);
@@ -40,12 +40,12 @@ final class TranslationFileLoader
             'yaml', 'yml' => YamlCatalogLoader::parse($content, $file),
             'xml' => $this->parseXml($content, $file),
             'xlf', 'xliff' => $this->parseXliff($content, $file),
-            default => throw new TextManagerException(sprintf('Unsupported translation format: %s', $extension)),
+            default => throw TextManagerException::ForPublicMessage('ender.translation.format_unsupported', 'This translation format is unsupported.', sprintf('Unsupported translation format: %s', $extension)),
         };
 
         foreach ($data as $key => $text) {
             if (!is_string($key) || !is_string($text)) {
-                throw new TextManagerException(sprintf('Translation entries must map string keys to string values: %s', $file));
+                throw TextManagerException::ForPublicMessage('ender.translation.entries_invalid', 'Translation entries must map text keys to text.', sprintf('Translation entries must map string keys to string values: %s', $file));
             }
         }
         $this->cache[$file] = ['digest' => $digest, 'data' => $data];
@@ -64,11 +64,11 @@ final class TranslationFileLoader
         try {
             $data = json_decode($content, true, 512, JSON_THROW_ON_ERROR);
         } catch (JsonException $exception) {
-            throw new TextManagerException(sprintf('Invalid JSON translation file: %s', $file), 0, $exception);
+            throw TextManagerException::ForPublicMessage('ender.translation.json_invalid', 'The JSON translation catalogue is invalid.', sprintf('Invalid JSON translation file: %s', $file), 0, $exception);
         }
 
         if (!is_array($data) || array_is_list($data) && $data !== []) {
-            throw new TextManagerException(sprintf('Expected a JSON object of translations: %s', $file));
+            throw TextManagerException::ForPublicMessage('ender.translation.json_root_invalid', 'A JSON object of translations is required.', sprintf('Expected a JSON object of translations: %s', $file));
         }
 
         return $data;
@@ -80,7 +80,7 @@ final class TranslationFileLoader
         $document = $this->loadDocument($content, $file);
         $root = $document->documentElement;
         if ($root === null || !in_array($root->localName, ['translations', 'texts', 'catalog'], true)) {
-            throw new TextManagerException(sprintf('Expected <translations>, <texts> or <catalog> root: %s', $file));
+            throw TextManagerException::ForPublicMessage('ender.translation.xml_root_invalid', 'The XML translation catalogue has an invalid root element.', sprintf('Expected <translations>, <texts> or <catalog> root: %s', $file));
         }
 
         $result = [];
@@ -96,14 +96,14 @@ final class TranslationFileLoader
                 $key = $child->localName;
             }
             if ($key === '') {
-                throw new TextManagerException(sprintf('Missing translation key in %s', $file));
+                throw TextManagerException::ForPublicMessage('ender.translation.xml_key_missing', 'An XML translation key is missing.', sprintf('Missing translation key in %s', $file));
             }
             if (array_key_exists($key, $result)) {
-                throw new TextManagerException(sprintf('Duplicate translation key %s in %s', $key, $file));
+                throw TextManagerException::ForPublicMessage('ender.translation.xml_key_duplicate', 'The XML catalogue contains a duplicate translation key.', sprintf('Duplicate translation key %s in %s', $key, $file));
             }
             foreach ($child->childNodes as $nested) {
                 if ($nested instanceof DOMElement) {
-                    throw new TextManagerException(sprintf('Nested XML translation entry is not supported: %s', $file));
+                    throw TextManagerException::ForPublicMessage('ender.translation.xml_nested_entry', 'Nested XML translation entries are unsupported.', sprintf('Nested XML translation entry is not supported: %s', $file));
                 }
             }
             $result[$key] = $child->textContent;
@@ -118,7 +118,7 @@ final class TranslationFileLoader
         $document = $this->loadDocument($content, $file);
         $root = $document->documentElement;
         if ($root === null || $root->localName !== 'xliff') {
-            throw new TextManagerException(sprintf('Expected XLIFF document: %s', $file));
+            throw TextManagerException::ForPublicMessage('ender.translation.xliff_root_invalid', 'An XLIFF document is required.', sprintf('Expected XLIFF document: %s', $file));
         }
 
         $xpath = new DOMXPath($document);
@@ -126,7 +126,7 @@ final class TranslationFileLoader
         // local-name() supports both XLIFF 1.2 (trans-unit) and 2.x (unit).
         $units = $xpath->query('//*[local-name()="trans-unit" or local-name()="unit"]');
         if ($units === false) {
-            throw new TextManagerException(sprintf('Unable to read XLIFF units: %s', $file));
+            throw TextManagerException::ForPublicMessage('ender.translation.xliff_read_failed', 'The XLIFF units could not be read.', sprintf('Unable to read XLIFF units: %s', $file));
         }
         foreach ($units as $unit) {
             if (!$unit instanceof DOMElement) {
@@ -139,10 +139,10 @@ final class TranslationFileLoader
                 $key = $source?->textContent ?? '';
             }
             if ($key === '' || ($source === null && $target === null)) {
-                throw new TextManagerException(sprintf('Invalid XLIFF unit in %s', $file));
+                throw TextManagerException::ForPublicMessage('ender.translation.xliff_unit_invalid', 'An XLIFF unit is invalid.', sprintf('Invalid XLIFF unit in %s', $file));
             }
             if (array_key_exists($key, $result)) {
-                throw new TextManagerException(sprintf('Duplicate XLIFF key %s in %s', $key, $file));
+                throw TextManagerException::ForPublicMessage('ender.translation.xliff_key_duplicate', 'The XLIFF catalogue contains a duplicate key.', sprintf('Duplicate XLIFF key %s in %s', $key, $file));
             }
             $result[$key] = ($target ?? $source)->textContent;
         }
@@ -153,7 +153,7 @@ final class TranslationFileLoader
     private function loadDocument(string $content, string $file): DOMDocument
     {
         if (!class_exists(DOMDocument::class)) {
-            throw new TextManagerException('XML/XLIFF support requires the ext-dom PHP extension.');
+            throw TextManagerException::ForPublicMessage('ender.translation.xml_extension_missing', 'XML and XLIFF require the PHP DOM extension.', 'XML/XLIFF support requires the ext-dom PHP extension.');
         }
 
         $previous = libxml_use_internal_errors(true);
@@ -161,7 +161,7 @@ final class TranslationFileLoader
             $document = new DOMDocument('1.0', 'UTF-8');
             // No entity substitution; external network resolution is forbidden.
             if (!$document->loadXML($content, LIBXML_NONET | LIBXML_NOBLANKS) || $document->doctype !== null) {
-                throw new TextManagerException(sprintf('Malformed or unsafe XML in %s', $file));
+                throw TextManagerException::ForPublicMessage('ender.translation.xml_parse_failed', 'The XML translation catalogue is invalid or unsafe.', sprintf('Malformed or unsafe XML in %s', $file));
             }
             return $document;
         } finally {

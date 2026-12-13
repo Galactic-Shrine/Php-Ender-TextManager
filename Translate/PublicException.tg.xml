@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<translations>
+  <text key="ender.translation.parameters_invalid">Яке аз параметрҳои тарҷума нодуруст аст.</text>
+  <text key="ender.translation.icu_invalid">Тарҷумаи ICU нодуруст аст.</text>
+  <text key="ender.translation.filename_invalid">Номи феҳристи тарҷума нодуруст аст.</text>
+  <text key="ender.translation.value_invalid">Қимати тарҷума бояд матн бошад.</text>
+  <text key="ender.translation.directory_unreadable">Ҷузвдони тарҷума мавҷуд нест ё хондани он имкон надорад.</text>
+  <text key="ender.translation.catalogue_format_unsupported">Ин формати феҳрист дастгирӣ намешавад.</text>
+  <text key="ender.translation.catalogue_missing">Феҳристи мувофиқи тарҷума ёфт нашуд.</text>
+  <text key="ender.translation.locale_invalid">Рамзи забон нодуруст аст.</text>
+  <text key="ender.translation.key_invalid">Яке аз калидҳои тарҷума нодуруст аст.</text>
+  <text key="ender.translation.domain_invalid">Домени тарҷума нодуруст аст.</text>
+</translations>

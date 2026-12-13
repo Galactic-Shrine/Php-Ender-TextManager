@@ -1,0 +1,5 @@
+<?xml version='1.0' encoding='utf-8'?>
+<translations>
+  <text key="Welcome">শেষ পর্যন্ত স্বাগতম!</text>
+  <text key="User.Greeting">হ্যালো {name}!</text>
+</translations>
