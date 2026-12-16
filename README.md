@@ -1,67 +1,41 @@
-# Ender TextManager
+<p align="center"><img src="https://raw.githubusercontent.com/Galactic-Shrine/Php-Ender-Workspace/26913ee80e8c9cdedca0c0dc7d0653809427a95e/.github/Images/EnderFramework.png" width="420" alt="Ender Framework banner with silver lettering and a purple orbit" /></p>
 
-Composer name: `ender/text-manager`. Namespace:
-`GalacticShrine\Ender\TextManager\`. Requires PHP 8.4+ and no Symfony/Twig.
+<h1 align="center"><img src="https://raw.githubusercontent.com/Galactic-Shrine/Php-Ender-Workspace/26913ee80e8c9cdedca0c0dc7d0653809427a95e/.github/Images/Favicon.png" width="36" height="36" align="middle" alt="Purple Ender Framework emblem" /> Galactic Shrine Ender TextManager</h1>
 
-```php
-$texts = new \GalacticShrine\Ender\TextManager\TextManager('en');
-$texts->addText('en', 'User.Greeting', 'Hello {name}!');
-echo $texts->getText('User.Greeting', 'en', null, ['name' => 'James']);
-```
+<p align="center"><strong>Short name</strong> Ender TextManager<br />
+<strong>Acronym</strong> G.S.E.T.M.<br />
+<strong>Language</strong> PHP 8.4 minimum<br />
+<strong>Ender 1.x</strong> PHP 8.4 and 8.5<br />
+<strong>Repository</strong> Php-Ender-TextManager<br />
+<strong>Composer package</strong> ender/text-manager</p>
 
-Packages ship files in `PROJECT/Translate/` with names such as
-`Checkout.en.json`. Ender package catalogues use PascalCase for this *domain* prefix. Different
-domains do not collide. `loadFiles($projectDirectory, $domain = '',
-$fileType = 'json')` accepts one extension or `all` for JSON, XML, XLIFF and YAML.
-`loadFiles()` still prefers the legacy `PROJECT/TextManager/` directory when
-present. Its `Translate/` import keeps the established runtime domains for
-`Message`, `Exception`, `Console`, `News` and `LocaleName`.
-`loadDirectory($directory)` discovers all supported formats in an explicit
-directory, keeps the exact domain spelling, and supports optional
-`domainAliases` for compatibility.
-`loadFile($filePath, $languageOverride = null, $domainOverride = null)` loads a
-single file. A missing translation falls back to the configured default language
-in the same domain. `getText()` returns `Text not found` when both fail.
-`Translate()` returns the requested key in that case.
+<p align="center"><strong>English</strong> | <a href="README.fr.md">Français</a></p>
 
-Language tags such as `en`, `ar-DZ`, `zh-Hans` and `zh-Hant` can include a
-script, region and variants. Legacy underscore separators are normalized.
-Each key segment starts with
-an ASCII letter and can then contain ASCII letters, digits and underscores.
-Dots separate segments, for example `User.Greeting`.
+<p align="center">
+  <img src="https://img.shields.io/badge/Status-Alpha-805500?style=flat-square" alt="Status · Alpha" />
+  <a href="LICENSE.md"><img src="https://img.shields.io/badge/License-BSD--3--Clause-21604A?style=flat-square" alt="License · BSD-3-Clause" /></a>
+  <!-- ALL-CONTRIBUTORS-BADGE:START -->
+  <a href="#contributors"><img src="https://img.shields.io/badge/all_contributors-1-orange.svg?style=flat-square" alt="All Contributors" /></a>
+  <!-- ALL-CONTRIBUTORS-BADGE:END -->
+</p>
 
-JSON files contain a flat map, for example `{"User.Greeting":"Hi!"}`.
-XML files use `<translations><text key="User.Greeting">Hi!</text></translations>`.
-XLIFF 1.2 (`.xlf` or `.xliff`) and 2.0 are supported with `ext-dom` installed.
-XML parsing forbids DTD declarations and external network access.
+<p align="center">Ender TextManager loads JSON, YAML, XML or XLIFF catalogs and looks up messages in the active locale followed by the configured fallback locales. <a href="GUIDE.md">Technical guide</a>. <strong>This project is in alpha and is not ready for production use.</strong></p>
 
-Legacy `Ender\TextManager\TextManager` and its exception remain available as
-deprecated aliases for migrating old source code.
-# YAML translation catalogs
+<h2 align="center"><a name="contributors"></a>Contributors</h2>
 
-Use the optional PECL `ext-yaml` extension with PHP 8.4 or 8.5. JSON, XML and
-XLIFF catalogs keep their existing behavior and do not require `ext-yaml`.
-`loadFile()` accepts `.yaml` and `.yml`. Either extension in `loadFiles()`
-selects both YAML spellings. The existing `all` selector includes them.
+<!-- ALL-CONTRIBUTORS-LIST:START -->
+<table align="center">
+  <tbody>
+    <tr>
+      <td align="center">
+        <a href="https://github.com/GsKizuna"><img src="https://avatars.githubusercontent.com/u/2974534?v=4&amp;s=80" width="80" alt=""/><br/><strong>GsKizuna</strong></a><br/>
+        <a href="https://github.com/Galactic-Shrine/Php-Ender-TextManager/commits?author=GsKizuna" title="Code">💻 Code</a>
+      </td>
+    </tr>
+  </tbody>
+</table>
+<!-- ALL-CONTRIBUTORS-LIST:END -->
 
-YAML accepts one UTF-8 mapping with string leaves. Nested mappings produce
-dotted keys, so `home: {title: "Welcome"}` is read as `home.title`. Existing
-dotted keys also work. Quote values that YAML could interpret as numbers or
-booleans. Translation strings, including ICU patterns, are kept as data.
+<h2 align="center">License</h2>
 
-Install `ext-yaml` for your PHP runtime from the PECL distribution (or via your
-OS package manager), then check `php --ri yaml`. Use `ext-intl` for typed ICU
-arguments such as `{count, plural, one {# item} other {# items}}`. Read the raw
-pattern by omitting parameters. Simple `{name}` interpolation is available
-without `ext-intl`.
-
-Set `yaml.decode_php=0`, `yaml.decode_timestamp=0` and `yaml.decode_binary=0`.
-Catalogs accept a single UTF-8 mapping with string leaves, up to 1 MiB,
-10,000 entries and 32 mapping levels. Custom tags, tag directives, sequences,
-non-string leaves and alias references are rejected. The ext-yaml callback
-API has no alias events and would ordinarily overwrite repeated PHP map keys.
-The loader prevents alias resolution and preserves distinct keys until it
-can validate their decoded forms. LibYAML resolves plain scalar types
-using YAML 1.1 rules.
-
-[Galactic-Shrine YAML authoring conventions](../Php-Ender-Documentation/I18N.md)
+<p align="center"><a href="LICENSE.md">BSD-3-Clause</a> © 2026 ⋞Galactic-Shrine⋟</p>
